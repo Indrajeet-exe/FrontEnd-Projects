@@ -1,0 +1,241 @@
+body{
+    background-color: #fff;
+}
+
+.body-section .automation-img img{
+    margin: 35px auto;
+    display: block;
+}
+
+.body-section .main-heading{
+    background-color: #003c71; 
+    height: 135px;
+    display: flex;
+    align-items: center;
+    padding-left: 75px;
+}
+
+.body-section .main-heading h2{
+    color: #fff;
+    font-weight: 500;
+}
+
+.body-section .container-fluid{
+    padding: 0;
+    margin: 0;
+}
+
+.body-section .container-fluid .body-content{
+    width: 95%;
+    margin: 50px auto;
+}
+
+/* ------------------------------------------------------------------------------------------- */
+
+.main-content .social-icon{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.main-content .social-icon{
+    padding: 25px 0;
+    border-bottom: 1px solid lightgray;
+}
+
+.main-content .social-icon i{
+    width: 45px;
+    height: 45px;
+    color: white;
+    margin: 0 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.main-content .social-icon .fa-facebook-f{
+    background-color: #3c5a99;
+}
+
+.main-content .social-icon .fa-linkedin-in{
+    background-color: #0077b5;
+}
+
+.main-content .social-icon .fa-twitter{
+    background-color: #1da1f2;
+}
+
+/* ------------------------------------------------------------------------------------------- */
+
+.wtp{
+    border-bottom: 1px dashed lightgray;
+    margin-bottom: 50px;
+}
+
+.wtp-heading{
+    margin-top: 25px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.wtp-heading i{
+    font-size: .8rem;
+    margin-right: 5px;
+    color: #f47920;
+}
+
+.wtp-content-img{
+    padding: 25px;
+} 
+
+.wtp-content{
+    padding: 25px 0;
+}
+
+.wtp-content-text{
+    line-height: 1.7;
+    font-weight: 400;
+}
+
+.wtp-text{
+    line-height: 1.7;
+    padding: 25px 0;
+    border-top: 1px dashed lightgray;
+    border-bottom: 1px dashed lightgray;
+    font-weight: 400;
+}
+
+/* ------------------------------------------------------------------------------------------- */
+
+.visit-us{
+    padding: 25px 0;
+    border-bottom: 1px dashed lightgray;
+}
+
+.visit-us p{
+    margin-bottom: 10px;
+    font-size: .8rem;
+    color: gray;
+}
+
+.visit-us p i{
+    margin-right: 10px;
+}
+
+.visit-button button{
+    width: 100%;
+    height: 60px;
+    border: 1px solid #003c71;
+    background: transparent;
+    color: #003c71;
+}
+
+.visit-button button:hover{
+    color: #f47920;
+    border-color: #f47920;
+    transition: .5s;
+}
+
+.visit-button button i{
+    margin-right: 10px;
+}
+
+/* ------------------------------------------------------------------------------------------- */
+
+.services{
+    padding: 25px 0;
+    border-bottom: 1px dashed lightgray;
+    margin-bottom: 25px;
+}
+
+.services .services-content{
+    margin-bottom: 25px;
+}
+
+.services-content h5{
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+}
+
+.services-content h5 i{
+    color: #f47920;
+    font-size: .6rem;
+    margin-right: 10px;
+}
+
+.services-content p{
+    margin: 10px 0;
+    color: gray;
+}
+
+.services-content p i{
+    margin-right: 10px;
+}
+
+/* ------------------------------------------------------------------------------------------- */
+
+.subscribe{
+    text-align: center;
+    border: 3px solid rgb(225, 225, 225);
+    border-top: none;
+    border-bottom: none;
+    max-width: 300px;
+    margin: 25px auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.subscribe p{
+    font-size: .8rem;
+    margin: 0 auto;
+    width: 90%;
+}
+
+.subscribe div{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.subscribe div p{
+    padding: 0 20px;
+    font-size: .9rem;
+}
+
+.subscribe div p:first-child{
+    border-right: 1px solid lightgray;
+}
+
+.subscribe div p i{
+    display: block;
+    margin: 5px 0;
+}
+
+.subscribe button{
+    width: 140px;
+    height: 35px;
+    margin: 20px auto;
+    border: 1px solid #f47920;
+    background: transparent;
+    color: #f47920;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: .9rem;
+}
+
+.subscribe button i{
+    margin-left: 15px;
+    font-size: .75rem;
+}
+
+.subscribe button:hover > i{
+    transform: translateX(10px);
+    transition: .5s;
+}

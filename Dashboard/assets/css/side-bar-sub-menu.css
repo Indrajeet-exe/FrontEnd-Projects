@@ -1,0 +1,36 @@
+.sub-menu {
+    height: 0;
+    display: none;
+}
+
+.sub-menu ul {}
+
+.sub-menu ul li {}
+
+.sub-menu ul li a {
+    padding: 10px 25px;
+    padding-right: 5px;
+}
+
+.sub-menu ul li a i {
+    font-size: .4rem;
+    margin-right: 15px;
+}
+
+.sub-menu ul li a i.fa-angle-right {
+    margin-left: auto;
+    font-size: .9rem;
+}
+
+.side-bar-menu-ul-li.toggle-sub-menu{
+    
+}
+
+.side-bar-menu-ul-li.toggle-sub-menu a i.fa-chevron-right{
+    transform: rotate(90deg);
+}
+
+.side-bar-menu-ul-li.toggle-sub-menu .sub-menu {
+    height: 100%;
+    display: block;
+}

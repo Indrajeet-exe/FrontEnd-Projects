@@ -1,0 +1,299 @@
+/** media query **/ 
+@media (min-width: 1300px) and (max-width: 1400px){
+
+.container {
+    max-width: 1300px;
+}
+
+}
+
+
+
+@media (min-width: 1200px) and (max-width: 1300px){
+.main-menu ul.navbar-nav li a {
+    font-size: 14px;
+    padding: 10px 15px !important;
+}
+
+
+
+}
+
+
+@media (min-width: 993px) and (max-width: 1200px){
+
+
+}
+
+@media (min-width: 768px) and (max-width: 992px){
+.about-info-text {
+    padding-right: 0;
+}
+.work-btn {
+    text-align: right;
+    margin-top: 10px;
+}
+section.careers-sec .col-lg-8.offset-2 {
+    margin-left: 0;
+}
+.copy-text {
+    text-align: center;
+}
+.copy-text ul {
+    display: flex;
+    justify-content: center;
+}
+
+}
+
+
+@media(max-width: 767px){
+.dropdown:hover .dropdown-menu {
+    display: none;
+}
+.dropdown-menu.show {
+    display: block !important;
+}
+.banner-silder {
+
+padding: 20px 0 60px;
+
+height: auto;
+}
+.banner-text h2 {
+    margin-bottom: 15px;
+    font-size: 32px;
+    line-height: 35px;
+}
+.banner-text span {
+    font-size: 20px;
+
+}
+section.company-info {
+    padding: 20px 0;
+
+}
+section.company-info .company-box {
+    margin-top: 30px;
+    border: none;
+}
+.customers-logo {
+    display: block;
+    text-align: center;
+}
+
+.customers-logo .single-logo {
+    border: 1px solid #5e5858;
+    width: 100%;
+    margin: 0;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.customers-logo .single-logo img {
+    margin: 0 auto;
+}
+section.customers-sec {
+    padding: 20px 0;
+}
+.tilt-sec h2 {
+    line-height: 30px;
+}
+section.why-team {
+    padding: 20px 0;
+}
+section.webinars-sec {
+    padding: 20px 0;
+}
+.webinars-box {
+margin-top: 0;
+margin-bottom: 15px;
+}
+.view-btn {
+    text-align: center;
+    margin: 20px 0 20px;
+}
+section.news-sec {
+    padding: 20px 0 50px;
+}
+.news-box {
+    margin-top: 0;
+    height: auto;
+    margin-bottom: 15px;
+}
+.news-btn {
+    margin: 0 0 0;
+
+}
+.partner-box .owl-nav button.owl-prev, .partner-box .owl-nav button.owl-next {
+    display: none;
+}
+section.careers-sec .col-lg-8.offset-2 {
+    margin-left: 0 !important;
+}
+.careers-text {
+    position: relative;
+    left: 0;
+    bottom: 0;
+    padding: 20px;
+}
+section.careers-sec {
+    padding: 20px 0 20px;
+
+}
+.careers-box {
+    margin: 0;
+    position: relative;
+}
+section.transform-sec {
+    padding: 20px 0;
+
+}
+.transform-text h3 {
+    font-size: 24px;
+}
+.text-md-end.service-btn {
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+footer .col-lg-3.col-md-6:not(:first-child) .footer-box {
+    padding-left: 0;
+}
+.copy-text ul li {
+    margin-right: 0;
+}
+.copy-text ul li a {
+    color: #000;
+    font-size: 14px;
+}
+.copy-text ul {
+    display: flex;
+    justify-content: center;
+}
+.footer-bottom {
+    margin-top: 20px;
+}
+.d-flex.right-btn {
+    justify-content: flex-start;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.dropdown-toggle:before {
+    left: auto;
+    right: 15px;
+    content: "\2b";
+    font-family: "Font Awesome 6 Free";
+    border: none;
+    transform: none;
+}
+header.header.sticky button.navbar-toggler span.line-2 {
+    top: 28px;
+}
+header.header.sticky button.navbar-toggler span.line-3 {
+    top: 44px;
+}
+.banner-text .banner-btn a {
+
+    margin-right: 15px;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+.team-silder .video-wrapper {
+
+    margin: 0 0 0;
+
+}
+.team-silder .owl-nav button.owl-prev, .team-silder .owl-nav button.owl-next{
+    display: none;
+}
+.qr-code-scrollToTop{
+    bottom: 10px;
+}
+section.inner-banner {
+    height: 360px;
+
+}
+.inner-banner-text h2 {
+    font-size: 30px;
+
+}
+.inner-banner-text h3 {
+    font-size: 24px;
+}
+
+.inner-banner-text p {
+    font-size: 16px;
+
+}
+section.about-info {
+    padding: 20px 0;
+}
+.about-info-text h2 {
+    line-height: 30px;
+    margin-bottom: 10px;
+}
+.about-info-text {
+    padding-right: 0;
+}
+.about-vision-box {
+    margin-top: 10px;
+}
+.webinars-box p {
+    font-size: 16px;
+
+}
+section.work-us {
+    padding: 20px 0;
+}
+.work-btn a {
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-size: 12px;
+    display: flow-root;
+    text-align: center;
+}
+.work-btn {
+    text-align: right;
+    margin-top: 5px;
+}
+footer {
+    padding: 20px 0;
+}
+
+.footer-box .footer-social h4 {
+    margin-bottom: 5px;
+}
+
+.footer-social {
+    margin-bottom: 10px;
+}
+.copy-text {
+    text-align: center;
+}
+.footer-bottom {
+    padding: 20px 0 0;
+
+}
+.about-info-img img {
+    height: auto;
+
+}
+div#navbarNav {
+    padding: 20px 0;
+}
+
+
+    
+}
+@media(max-width: 480px){
+
+    
+}
+
+@media(max-width: 360px){
+
+    
+}
+
+
+

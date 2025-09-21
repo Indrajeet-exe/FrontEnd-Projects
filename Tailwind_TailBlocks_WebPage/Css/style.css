@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.main-header{
+    box-shadow: 0 0 5px 0 rgba(0, 0, 0, 1);
+}
+
+.first-header{
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.fa-house{
+    color: #6366f1;
+    font-size: 1.25rem;
+}
+
+.nav-btn{
+    background-color: #6366f1;
+    color: white;
+}
+
+.fa-brands{
+    font-size: 3rem;
+}

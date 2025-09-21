@@ -1,0 +1,123 @@
+.dropdown-link:hover > .dropdown{
+    visibility: visible;
+    transform: translateY(0px);
+    opacity: 1;
+}
+
+.dropdown{
+    left: 0;
+    top: 100%;
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+    border-radius: 10px;
+    border: 1px solid lightgray;
+    background-color: rgb(255, 255, 255);
+    transition: .2s;
+    transform: translateY(-5px);
+}
+
+.dropdown-content{
+    display: flex;
+    width: 550px;
+}
+
+.dropdown-content-col{
+    margin: 10px 0;
+    padding-right: 50px;
+}
+
+.dropdown-content-col:first-child{
+    border-right: 1px solid lightgray;
+}
+
+.dropdown-content-row{
+    display: flex;
+    align-items: center;
+    margin: 10px;
+    cursor: pointer;    
+}
+
+.dropdown-content-row:hover{
+    color: blue;
+}
+
+.dropdown-content-row div:first-child{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+}
+
+.dropdown-content-row div i{
+    font-size: 1rem;
+}
+
+.dropdown-content-row h4{
+    font-weight: 500;
+    font-size: .95rem;
+}
+
+.dropdown-content-row p{
+    font-size: .8rem;
+}
+
+.dropdown-content-col:last-child{
+    margin: 20px 30px;
+}
+
+.dropdown-content-col > h4{
+    font-weight: 500;
+    color: rgb(10, 10, 10);
+}
+
+.dropdown-content-col > p{
+    font-size: .8rem;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.dropdown-content-col > p > i{
+    visibility: hidden;
+    transition:  all .1s linear;
+    color: blue;
+    font-size: 1rem;
+}
+
+.dropdown-content-col > p:hover > i{
+    transform: translateX(7px);
+    visibility: visible;
+}
+
+.dropdown-content-col > p:hover{
+    color: blue;
+}
+
+.d-content{
+    padding: 5px;
+    width: 250px;
+}
+
+.d-c-row{
+    margin: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid lightgray;
+}
+
+.d-c-row:last-child{
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.d-c-row h4{
+    font-weight: 500;
+    font-size: .95rem;
+}
+
+.d-c-row p{
+    font-size: .8rem;
+    width: 100%;
+    margin: 10px 0;
+}

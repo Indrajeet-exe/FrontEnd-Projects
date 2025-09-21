@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.cards-slider-section{
+    width: 100%;
+    min-height: 100vh;
+    padding: 2%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f2f2f2;
+    /* background: red; */
+}
+
+.cards-slider-content{
+    height: 100%;
+    width: 100%;
+    padding: 50px;
+    /* overflow: hidden; */
+    /* background: blue; */
+}
+
+.cards-slider{
+    width: auto;
+    display: flex;
+    /* background: green; */
+    /* padding: 10px; */
+}
+
+.card{
+    border: none;
+    margin: 20px;
+    width: 400px;
+    height: 400px;
+    margin-left: 0;
+    cursor: pointer;
+    border-radius: 5px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover{
+    background: rgb(218, 234, 255);
+}
+
+.card-img{
+    max-height: 200px;
+    width: 100%;
+}
+
+.card-img img{
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.card-content{
+    padding: 25px 35px;
+}
+
+.card-content p{
+    color: gray;
+    font-size: .9rem;
+    font-weight: 500;
+    margin-bottom: 35px;
+}
+
+.card-content h6{
+    margin-bottom: 25px;
+    font-weight: 600; 
+}
+
+.card-content button{
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #5f1ebe;
+}
+
+/* ----------------------------------------------------- */
+
+.slider-buttons{
+    position: relative;
+    margin: 25px 0;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.slider-btn{
+    color: #5f1ebe;
+    transition: color .3s ease;
+    position: relative;
+    width: 25px;
+    margin-right: 10px;
+    left: 0;
+    outline: none;
+    border: none;
+    background: #fff;
+    height: 35px;
+    border-radius: 5px;
+    border: 1px solid lightgray;
+    transition: .1s;
+}
+
+.slider-btn:hover{
+    color: #4100a1;
+    border: 1px solid gray;
+}
+
+.slider-btn::after,
+.slider-btn::before{
+    font-size: 1rem;
+}
+
+
+

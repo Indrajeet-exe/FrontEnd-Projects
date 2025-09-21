@@ -1,0 +1,97 @@
+/* --------------------Css For Whole Web Pages-------------------- */
+
+*{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* --------------------Css For Navbar--------------------  */
+
+.navbar{
+    display: flex;
+    background-color: #34495e;
+    height: 80px;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* --------------------Css For Nav Logo--------------------  */
+
+.nav-logo{
+    margin-left: 50px;
+}
+
+.nav-logo li{
+    padding: 10px 25px;
+    margin: 5px;
+}
+.nav-logo li a{
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* --------------------Css For Nav Items--------------------  */
+
+.nav-items{
+    margin-right: 50px;
+}
+
+.nav-items ul{
+    display: flex;
+}
+
+.nav-items ul li{
+    padding: 10px 25px;
+    margin: 5px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+}
+
+.nav-items ul li a{
+    color: white;
+    font-size: 1rem;
+}
+
+.nav-items .active,
+.nav-items li:hover{
+    border: 1px solid white;
+    transition: .5s;
+}
+
+/* --------------------Css For Nav Toggle Button--------------------  */
+
+.nav-toggle-btn{
+    margin-right: 50px;
+    display: none;
+}
+
+.nav-toggle-btn li{
+    padding: 5px 15px;
+    margin: 5px;
+}
+
+.nav-toggle-btn li a{
+    font-size: 1.75rem;
+    color: white;
+}
+
+.nav-toggle-btn li:hover{
+    border: 2px solid white;
+    border-radius: 5px;
+}
+
+/* Css For Body Section  */
+
+.body{
+    background: url(/images/360_F_408347240_XoD3pgXWa44LJh8wL2K9nII6Gbdn0nPN.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: calc(100vh - 80px);
+}

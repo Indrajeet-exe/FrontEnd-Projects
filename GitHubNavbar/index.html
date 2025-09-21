@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fully Responsive Navbar</title>
+    <link rel="shortcut icon" href="/images/github.svg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dropdowns.css">
+    <link rel="stylesheet" href="responsive.css">
+    <script src="https://kit.fontawesome.com/5c2e67989f.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+
+            <div class="nav-items">
+
+                <div class="nav-logo">
+                    <i class="fa-brands fa-github"></i>
+                </div>
+
+                <ul class="nav-links" id="navLinks">
+                    <li class="dropdown-link"><a href="#">Product<i class="fa-solid fa-angle-down"></i></a>
+                        <div class="dropdown">
+                            <div class="dropdown-content">
+                                <div class="dropdown-content-col">
+                                    <div class="dropdown-content-row">
+                                        <div>
+                                            <i class="fa-solid fa-network-wired"></i>
+                                        </div>
+                                        <div>
+                                            <h4>Actions</h4>
+                                            <p>Automate any workflow</p>
+                                        </div>
+                                    </div>
+                                    <div class="dropdown-content-row">
+                                        <div>
+                                            <i class="fa-solid fa-cube"></i>
+                                        </div>
+                                        <div>
+                                            <h4>Packages</h4>
+                                            <p>Host and manage packages</p>
+                                        </div>
+                                    </div>
+                                    <div class="dropdown-content-row">
+                                        <div>
+                                            <i class="fa-solid fa-shield"></i>
+                                        </div>
+                                        <div>
+                                            <h4>Security</h4>
+                                            <p>Find and fix vulnerabilities</p>
+                                        </div>
+                                    </div>
+                                    <div class="dropdown-content-row">
+                                        <div>
+                                            <i class="fa-solid fa-computer"></i>
+                                        </div>
+                                        <div>
+                                            <h4>Codespaces</h4>
+                                            <p>Instant dev environments</p>
+                                        </div>
+                                    </div>
+                                    <div class="dropdown-content-row">
+                                        <div>
+                                            <i class="fa-solid fa-robot"></i>
+                                        </div>
+                                        <div>
+                                            <h4>capilot</h4>
+                                            <p>Write better code with AI</p>
+                                        </div>
+                                    </div>
+                                    <div class="dropdown-content-row">
+                                        <div>
+                                            <i class="fa-solid fa-code"></i>
+                                        </div>
+                                        <div>
+                                            <h4>Code review</h4>
+                                            <p>Manage code changes</p>
+                                        </div>
+                                    </div>
+                                    <div class="dropdown-content-row">
+                                        <div>
+                                            <i class="fa-solid fa-circle-info"></i>
+                                        </div>
+                                        <div>
+                                            <h4>Issues</h4>
+                                            <p>Plan and track work</p>
+                                        </div>
+                                    </div>
+                                    <div class="dropdown-content-row">
+                                        <div>
+                                            <i class="fa-solid fa-comments"></i>
+                                        </div>
+                                        <div>
+                                            <h4>Discussions</h4>
+                                            <p>Collaborate outside of code</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="dropdown-content-col">
+                                    <h4>Explore</h4>
+                                    <p>All features</p>
+                                    <p>Documentation<i class="fa-solid fa-arrow-up-right-from-square"></i></p>
+                                    <p>GitHub Skills<i class="fa-solid fa-arrow-up-right-from-square"></i></p>
+                                    <p>Blog<i class="fa-solid fa-arrow-up-right-from-square"></i></p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="dropdown-link"><a href="#">Solutions<i class="fa-solid fa-angle-down"></i></a>
+                        <div class="dropdown">
+                            <div class="d-content">
+                                <div class="d-c-row">
+                                    <h4>By Plan</h4>
+                                    <p>Enterprise</p>
+                                    <p>Teams</p>
+                                    <p>Compare all</p>
+                                </div>
+                                <div class="d-c-row">
+                                    <h4>By Solution</h4>
+                                    <p>CI/CD & Automation</p>
+                                    <p>DevOps</p>
+                                    <p>DevSecOps</p>
+                                </div>
+                                <div class="d-c-row">
+                                    <h4>Case Studies</h4>
+                                    <p>Customer Stories</p>
+                                    <p>Resourses</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="dropdown-link"><a href="#">Open Source<i class="fa-solid fa-angle-down"></i></a>
+                        <div class="dropdown">
+                            <div class="d-content">
+                                <div class="d-c-row">
+                                    <h4>GitHub Sponsors</h4>
+                                    <p>Fund open source developers</p>
+                                </div>
+                                <div class="d-c-row">
+                                    <h4>The ReadME Project</h4>
+                                    <p>GitHub community articles</p>
+                                </div>
+                                <div class="d-c-row">
+                                    <h4>Repositories</h4>
+                                    <p>Topics</p>
+                                    <p>Trending</p>
+                                    <p>Collections</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="#">Pricing</a></li>
+
+                    <div class="nav-link-items">
+                        <div class="nav-search-box">
+                            <input type="text" placeholder="Search GitHub">
+                        </div>
+                        <div class="sign-in-btn">
+                            <button class="btn">Sign in</button>
+                        </div>
+                    </div>
+
+                </ul>
+
+            </div>
+
+            <div class="nav-items">
+
+                <div class="nav-search-box">
+                    <input type="text" placeholder="Search GitHub">
+                </div>
+
+                <div class="nav-btns">
+                    <button class="btn1">Sign in</button>
+                    <button class="btn2">Sign up</button>
+                </div>
+
+            </div>
+
+            <div class="menu-bars" onclick="toggleBars(this)">
+                <div class="bar1"></div>
+                <div class="bar2"></div>
+                <div class="bar3"></div>
+            </div>
+
+        </nav>
+    </header>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

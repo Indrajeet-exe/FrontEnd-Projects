@@ -1,0 +1,138 @@
+.layout-wrapper.toggle-mode{
+    background-color: #232333;
+}
+
+.layout-wrapper.toggle-mode .side-bar {
+    background-color: #2b2c40;
+    box-shadow: 0 0 0.375rem 0.25rem #00000026;
+}
+
+.layout-wrapper.toggle-mode .side-bar-top-logo h4 {
+    color: #cbcbe2;
+}
+
+.layout-wrapper.toggle-mode .side-bar-toggler {
+    background-color: #232333;
+}
+
+.layout-wrapper.toggle-mode .side-bar-toggler a {
+    background-color: #696cff;
+    color: white;
+}
+
+.layout-wrapper.toggle-mode .side-bar-menu ul::-webkit-scrollbar-track {
+    background: #2b2c40;
+}
+
+.layout-wrapper.toggle-mode .side-bar-menu ul::-webkit-scrollbar-thumb {
+    background: #2b2c40;
+}
+
+.layout-wrapper.toggle-mode .side-bar-menu ul::-webkit-scrollbar-thumb:hover {
+    background: #2b2c40;
+}
+
+.layout-wrapper.toggle-mode .side-bar-menu ul div p {
+    color: #7071a4;
+}
+
+.layout-wrapper.toggle-mode .side-bar-menu ul div span::before {
+    background-color: #7071a4;
+}
+
+.layout-wrapper.toggle-mode .side-bar-menu ul li a:hover {
+    background-color: rgba(105, 108, 255, 0.1);
+}
+
+.layout-wrapper.toggle-mode .side-bar-menu ul li a.active {
+    background-color: rgb(105, 108, 255);
+}
+
+.layout-wrapper.toggle-mode .side-bar-menu ul li a.active::before {
+    background-color: #696cff;
+}
+
+.layout-wrapper.toggle-mode .side-bar-menu ul li a.active {
+    color: #ffffff;
+}
+
+.layout-wrapper.toggle-mode .side-bar-menu ul li a {
+    color: #9192b7;
+}
+
+.layout-wrapper.toggle-mode .main-section-header {
+    background-color: #2b2c40;
+    box-shadow: 0 0 0.375rem 0.25rem #00000026;
+}
+
+.layout-wrapper.toggle-mode .nav .nav-search-box a {
+    color: #a3a4cc;
+}
+
+.layout-wrapper.toggle-mode .nav .nav-search-box input {
+    background-color: #2b2c40;
+    color: #a3a4cc;
+}
+
+.layout-wrapper.toggle-mode .nav .nav-menu ul li a {
+    color: #a3a4cc;
+}
+
+.layout-wrapper.toggle-mode .main-section-footer .container-fluid .row .copy-right p{
+    color: #a3a4cc;
+}
+
+.layout-wrapper.toggle-mode .main-section-footer .container-fluid .row .footer-links ul li a{
+    color: #a3a4cc;
+}
+
+.layout-wrapper.toggle-mode .main-section-content .container-fluid .row .box .card {
+    box-shadow: 0 0 0.375rem 0.25rem #00000026;
+    background-color: #2b2c40;
+}
+
+.layout-wrapper.toggle-mode .main-section-content .container-fluid .row-1 .box-1 .card .col-7 h5 {
+    color: #696cff;
+}
+
+.layout-wrapper.toggle-mode .main-section-content .container-fluid .row-1 .box-1 .card .col-7 p {
+    color: #697a8d;
+}
+
+.layout-wrapper.toggle-mode .main-section-content .container-fluid .row-1 .box-1 .card .col-7 button {
+    color: #696cff;
+    background-color: rgba(105, 108, 255, 0.25);
+}
+
+.layout-wrapper.toggle-mode .dropdown {
+    background-color: #2b2c40;
+    box-shadow: 0 0 0.375rem 0.25rem #00000026;
+}
+
+.layout-wrapper.toggle-mode .user-dropdown .user-options ul {
+    border-top: 1px solid #444564;
+}
+
+.layout-wrapper.toggle-mode .shortcuts-dropdown .shortcuts-btn ul:first-child {
+    border-right: 1px solid #444564;
+}
+
+.layout-wrapper.toggle-mode .shortcuts-dropdown .shortcuts-btn ul li {
+    border-top: 1px solid #444564;
+}
+
+.layout-wrapper.toggle-mode .notification-dropdown .notification-header {
+    border-bottom: 1px solid #444564;
+}
+
+.layout-wrapper.toggle-mode .notification-dropdown .notification-mail ul li {
+    border-top: 1px solid #444564;
+}
+
+.layout-wrapper.toggle-mode .notification-dropdown .notification-footer {
+    border-top: 1px solid #444564;
+}
+
+.layout-wrapper.toggle-mode .notification-dropdown .notification-mail ul::-webkit-scrollbar-thumb {
+    background: #444564;
+}

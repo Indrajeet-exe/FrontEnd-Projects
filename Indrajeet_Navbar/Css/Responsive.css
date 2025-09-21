@@ -1,0 +1,38 @@
+/* --------------------Css For Responsive Navbar--------------------  */
+
+@media screen and (max-width : 1025px) {
+    .nav-toggle-btn {
+        display: block;
+    }
+
+    .nav-items ul {
+        position: fixed;
+        width: 100%;
+        height: auto;
+        background-color: #2f3640;
+        top: 80px;
+        left: -100%;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        transition: all .5s;
+    }
+
+    .nav-items ul li {
+        margin: 20px 0px;
+    }
+
+    .nav-items .active,
+    .nav-items li:hover {
+        border: none;
+    }
+
+    .nav-items .active a,
+    .nav-items li a:hover {
+        color: #3498db;
+    }
+
+    .nav-items ul.show {
+        left: 0;
+    }
+}

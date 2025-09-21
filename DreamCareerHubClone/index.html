@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamCareerHub.Com</title>
+    <link rel="shortcut icon" href="/assets/images/Nav_Logo.png" type="image/x-icon">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+    <!-- Font Awesome Icons -->
+    <script src="https://kit.fontawesome.com/0656a3ca46.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/5c2e67989f.js" crossorigin="anonymous"></script>
+    <!-- Css -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/responsive.css">
+    <!-- Jquery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+</head>
+
+<body>
+
+    <!------------------------------------ Header Section Starts Here ---------------------------------------->
+
+    <header class="header">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12">
+                    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                        <div class="container-fluid">
+                            <a class="navbar-brand" href="/index.html">
+                                <img src="/assets/images/Nav_Logo.png" alt="Logo">
+                            </a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/index.html">Home</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/courses.html">Courses</a>
+                                    </li>
+                                    <li class="nav-item dropdown">
+                                        <a class="nav-link" href="/blog.html">Blog</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/support.html">Support</a>
+                                    </li>
+                                </ul>
+                                <button class="btn sign-in-btn" type="submit">SIGN IN</button>
+                                <!-- <form class="d-flex" role="search"></form> -->
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!------------------------------------ Hero Section Starts Here ---------------------------------------->
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 hero-section-content">
+                    <h3>Welcome to The Dream Career Hub</h3>
+                    <h4>One stop solution for all Action Takers</h4>
+                    <button data-bs-toggle="modal" data-bs-target="#myModal">REGISTER FOR FREE WEBINAR</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----------------------------------- Courses Section Starts Here ---------------------------------------->
+
+    <section class="courses-section">
+        <div class="container">
+            <div class="row courses-section-header">
+                <div class="col-lg-4 col-12 all-courses">
+                    <h1>All Courses</h1>
+                </div>
+                <div class="col-lg-4 col-12 category">
+                    <p>Category</p>
+                    <select name="Category" id="Category">
+                        <option value="#">All</option>
+                        <option value="#">SILVER</option>
+                        <option value="#">GOLD</option>
+                        <option value="#">DIAMOND</option>
+                        <option value="#">BASIC</option>
+                        <option value="#">PLATINUM</option>
+                    </select>
+                </div>
+                <div class="col-lg-4 col-12 search-courses">
+                    <input type="text" placeholder="Search Course">
+                    <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/1.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>19999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Action Takers Club</h6>
+                        <p>
+                            Start your Day with a Great rituals
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/2.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Public Speaking Championship</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/3.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>10000 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Group Discussion Challenge</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/4.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>19999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Action Takers Club</h6>
+                        <p>
+                            Start your Day with a Great rituals
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/5.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Public Speaking Championship</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/6.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>10000 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Group Discussion Challenge</h6>
+                        <p>
+                            Start your Day with a Great rituals
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/7.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>19999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Action Takers Club</h6>
+                        <p>
+                            Start your Day with a Great rituals
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/8.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Public Speaking Championship</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/9.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>10000 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Group Discussion Challenge</h6>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/10.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>19999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Action Takers Club</h6>
+                        <p>
+                            Start your Day with a Great rituals
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/11.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Public Speaking Championship</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/12.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>10000 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Group Discussion Challenge</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/13.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>19999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Action Takers Club</h6>
+                        <p>
+                            Start your Day with a Great rituals
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/14.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Public Speaking Championship</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/15.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>10000 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Group Discussion Challenge</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/16.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>19999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Action Takers Club</h6>
+                        <p>
+                            Start your Day with a Great rituals
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/17.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Public Speaking Championship</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/18.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>10000 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Group Discussion Challenge</h6>
+                        <p>
+                            Start your Day with a Great rituals
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/19.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>19999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Action Takers Club</h6>
+                        <p>
+                            Start your Day with a Great rituals
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/20.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Public Speaking Championship</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/21.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>10000 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Group Discussion Challenge</h6>
+                        <p>
+                            Start your Day with a Great rituals
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/22.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>19999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Action Takers Club</h6>
+                        <p>
+                            Start your Day with a Great rituals
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/23.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Public Speaking Championship</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/24.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Public Speaking Championship</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/25.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Public Speaking Championship</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card course-card">
+                    <img class="card-image" src="/assets/images/courses/26.png" alt="#">
+                    <div class="card-price">
+                        <img src="/assets/images/Courses_Logo.jpg" alt="#">
+                        <p>Aamar Srivastava</p>
+                        <p>999 INR</p>
+                    </div>
+                    <div class="card-text">
+                        <h6>Public Speaking Championship</h6>
+                        <p>9 Week Consistent Action will help you to become an Effective Communicator</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--------------------------------- Testimonials Section Starts Here ------------------------------------->
+
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-12 testimonial-content">
+                    <img src="/assets/images/testimonials/1.jpg" alt="#">
+                    <p>“He is one of the great mentor I ever 
+                        met, He helps everyone guiding 
+                        them, motivating them and 
+                        supporting them & I am grateful to 
+                        be guided under him.”</p>
+                    <h6>Hemant Singh</h6>
+                    <p>Project Assistant- IIT Roorkee 
+                        BIAS Alumni</p>
+                </div>
+                <div class="col-lg-3 col-12 testimonial-content">
+                    <img src="/assets/images/testimonials/2.jpg" alt="#">
+                    <p>When no one was there, Amar sir 
+                        was there. He is very intelligent, 
+                        energetic and helpful person. 
+                        Helping people is a gift of God and 
+                        you have that gift. Thanks a lot for 
+                        always giving support</p>
+                    <h6>Neeraj Pandey</h6>
+                    <p>Cloud Engineer- News Corp 
+                        BIAS Alumni</p>
+                </div>
+                <div class="col-lg-3 col-12 testimonial-content">
+                    <img src="/assets/images/testimonials/3.png" alt="#">
+                    <p>"It has been always pleasure to talk 
+                        to you and get a career guidance as 
+                        and when required. Your up to 
+                        technology knowledge is really 
+                        amazing and kind of positivity you 
+                        implant to people is outstanding. 
+                        Thanks your all your support so far." </p>
+                    <h6>Vivek Pandey</h6>
+                    <p>Project Manager- Tata 
+                        Communications</p>
+                </div>
+                <div class="col-lg-3 col-12 testimonial-content">
+                    <img src="/assets/images/testimonials/4.png" alt="#">
+                    <p>"My mentor is Amar sir and I can 
+                        proudly say that he is my mentor. He 
+                        used to help me on all way related to 
+                        my subject and as well as career. 
+                        He used answer every thing and 
+                        whenever he used talk I feel 
+                        Motivated and charged up and I am 
+                        Lucky to have Amar sir "</p>
+                    <h6>Shanawas R</h6>
+                    <p>Final Year Student- Sathyabama 
+                        University</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------------------------------------ Footer Section Starts Here ---------------------------------------->
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row footer-content">
+                <div class="col-lg-10 col-12">
+                    <div class="footer-links">
+                        <p>© 2023 Dream Career Hub</p>
+                        <ul>
+                            <li><a href="/index.html">Home</a></li>
+                            <li><a href="/support.html">Support</a></li>
+                            <li><a href="/terms.html">Terms & Conditions</a></li>
+                            <li><a href="/privacypolicy.html">Privacy Policy</a></li>
+                            <li><a href="/disclosure.html">Disclosure</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-12">
+                    <div class="footer-links">
+                        <ul>
+                            <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!------------------------------------ Model Section Starts Here ---------------------------------------->
+
+    <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <img src="/assets/images/PopUp_Image.jpg" alt="#">
+                </div>
+                <div class="modal-body">
+                    <h3>Download ATS Proof Resume</h3>
+                    <p>Stop wasting time submitting online applications that go nowhere and waiting on call backs that
+                        never happen.</p>
+                </div>
+                <div class="modal-footer">
+                    <input type="text" placeholder="Your Name*">
+                    <input type="text" placeholder="Your Email*">
+                    <button type="button" class="btn btn-primary">DOWNLOAD</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3"
+        crossorigin="anonymous"></script>
+    <script src="/assets/js/script.js"></script>
+</body>
+
+</html>

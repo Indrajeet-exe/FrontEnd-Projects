@@ -1,0 +1,143 @@
+.home {
+    background-image: url(/Images/home.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+}
+
+.home-content {
+    position: absolute;
+    top: 25%;
+    left: 5%;
+    height: 70%;
+}
+
+.home-content-first-div {
+    margin-bottom: 20px;
+}
+
+.home-content-first-div h1 {
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.home-content-first-div p {
+    color: white;
+    margin: 20px 0;
+    font-weight: 200;
+    font-size: 0.9rem;
+}
+
+.home-content-first-div .btn {
+    margin-top: 10px;
+    padding: 15px 30px;
+    border-radius: 40px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.home-content-first-div .btn:hover {
+    background-color: #0084ea;
+    color: white;
+}
+
+.home-content-second-div {
+    align-items: center;
+}
+
+.home-content-second-div .col-md{
+    padding: 20px;
+}
+
+.home-content-second-div .col-md .content {
+    display: flex;
+}
+
+.home-content-second-div .col-md .content h4 {
+    color: #ffc745;
+    margin: 10px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.leaf-img {
+    height: 70px;
+    width: 30px;
+}
+
+.company-logo {
+    text-align: left;
+    margin-left: 25px;
+}
+
+.company-img {
+    margin: 10px;
+    width: 205px;
+    height: 47px;
+}
+
+
+
+/* ---------- Media Queries For Home Section ------------ */
+
+@media screen and (max-width:991px) {
+    .home-content {
+        top: 25%;
+        left: 5%;
+    }
+
+    .home-content-first-div h1{
+        font-size: 2.5rem;
+    }
+
+    .home-content-first-div p{
+        font-size: 0.8rem;
+    }
+
+    .home-content-first-div .btn{
+        padding: 10px 25px;
+        font-size: 0.8rem;
+    }
+}
+
+@media screen and (max-width:767px){
+    .home-content {
+        top: 20%;
+        left: 5%;
+    }
+
+    .home-content-first-div h1{
+        font-size: 2.25rem;
+    }
+
+    .home-content-first-div p{
+        font-size: 0.7rem;
+    }
+
+    .home-content-first-div .btn{
+        padding: 10px 25px;
+        font-size: 0.7rem;
+    }
+
+    .home-content-second-div .col-md{
+        padding: 10px;
+    }
+
+    .home-content-second-div .col-md .content h4{
+        font-size: 0.7rem;
+    }
+
+    .leaf-img{
+        height: 55px;
+        width: 25px;
+    }
+
+    .company-img {
+        width: 100px;
+        height: 25px;
+    }
+}

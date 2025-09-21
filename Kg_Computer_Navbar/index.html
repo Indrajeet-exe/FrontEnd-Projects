@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KGComputer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/sidebarmenu.css">
+    <link rel="stylesheet" href="css/submenuofnavbar.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/5c2e67989f.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+        <nav class="navbar">
+            
+        <div class="logo">
+            <li><a href="#"><i class="fa-solid fa-desktop icon"></i>KGComputer</a></li>
+        </div>
+
+        
+        <div class="open-nav-items" onclick="toggleNavbar()"> 
+            <a href="javascript:void(0)">MENU<i class="fa-solid fa-caret-down "></i></a>
+        </div>
+
+        <ul class="nav-items" id="nav-items">
+
+            <li class="active"><a href="#"><i class="fa-solid fa-house icon"></i>HOME</a></li>
+
+            <li><a href="#"><i class="fa-solid fa-user icon"></i>ABOUT US</i></a>
+                <div class="sub-menu">
+                    <ul>
+                        <li><a href="#">KGCOMPUTER</a></li>
+                        <li><a href="#">OUR TEAM</a></li>
+                        <li><a href="#">OUR MISSION</a></li>
+                        <li><a href="#">OUR VISSION</a></li>
+                    </ul>
+                </div>
+            </li>
+
+            <li><a href="#"><i class="fa-solid fa-book icon"></i>COURSES</a>
+                <div class="sub-menu">
+                    <ul>
+                        <li><a href="#">BCA</a></li>
+                        <li><a href="#">BBA</a></li>
+                        <li><a href="#">MCA</a></li>
+                        <li><a href="#">MBA</a></li>
+                        <li><a href="#">B.Tech</a></li>
+                        <li><a href="#">M.Tech</a></li>
+                    </ul>
+                </div>
+            </li>
+            
+            <li><a href="#"><i class="fa-solid fa-building-columns icon"></i>ADMISSIONS</a>
+                <div class="sub-menu">
+                    <ul>
+                        <li><a href="#">OVERVIEW</a></li>
+                        <li><a href="#">FEE STRUCTURE</a></li>
+                        <li><a href="#">SCHOLARSHIP</a></li>
+                        <li><a href="#">DOWNLOAD FORMS</a></li>
+                        <li><a href="#">ADMISSION PROCEDURE</a></li>
+                    </ul>
+                </div>
+            </li>
+
+            <li><a href="#"><i class="fa-solid fa-street-view icon"></i>PLACEMENTS</a>
+                <div class="sub-menu">
+                    <ul>
+                        <li><a href="#">OVERVIEW</a></li>
+                        <li><a href="#">THE TEAM</a></li>
+                        <li><a href="#">PLACEMENT RECORDS</a></li>
+                        <li><a href="#">PLACEMENT POLICY</a></li>
+                        <li><a href="#">INDUSTRY-ACADEMIA PARTNERSHIP</a></li>
+                    </ul>
+                </div>
+            </li>
+            
+            <li><a href="#"><i class="fa-solid fa-phone icon"></i>CONTACT US</a>
+                <div class="sub-menu">
+                    <ul>
+                        <li><a href="#"><i class="icon fa-solid fa-phone"></i>+918439011538</a></li>
+                        <li><a href="#"><i class="icon fa-brands fa-whatsapp"></i>+917583551206</a></li>
+                        <li><a href="#"><i class="icon fa-brands fa-instagram"></i>@kgcomputer</a></li>
+                        <li><a href="#"><i class="icon fa-brands fa-facebook"></i>KGComputer</a></li>
+                        <li><a href="#"><i class="icon fa-solid fa-envelope"></i>kgcomputer@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </li>
+
+        </ul>
+        
+        <div class="menu-bar">
+            <a href="javascript:void(0)">
+                <i class="fa-solid fa-bars" onclick="openSideNav()"></i>
+            </a>
+        </div>
+
+        
+    </nav>
+
+    <div class="side-nav" id="mysidenav">
+        <div class="cross-icon">
+            <a href="javascript:void(0)" onclick="closeSideNav()"><i class="fa-solid fa-xmark"></i></a>
+        </div>
+        <a href="#" class="happenings">Happenings<i class="fa-solid fa-caret-right dropdown"></i></a>
+        <div class="sub-menu-of-side-nav">
+            <a href="#">Media Coverage</a>
+            <a href="#">Photo Gallery</a>
+            <a href="#">Video Gallary</a>
+            <a href="#">Events</a>
+            <a href="#">TEDxGLAU</a>
+            <a href="#">Workshops</a>
+            <a href="#">Guest Lectures</a>
+        </div>
+        <a href="#">NIRF</a>
+        <a href="#">Why GLA</a>
+        <a href="#">Research</a>
+        <a href="#">Alumni</a>
+        <a href="#">Careers</a>
+        <a href="#">Contact Us</a>
+        
+    </div>
+    
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="javascript/script.js"></script>
+    <script src="jquery/jquery.js"></script>
+</body>
+
+</html>

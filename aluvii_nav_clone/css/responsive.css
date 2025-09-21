@@ -1,0 +1,179 @@
+@media screen and (min-width:1075px) {
+    .nav-items li:hover>.dropdown {
+        transform: translateY(0px);
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+@media screen and (max-width:1075px) {
+
+    .nav-logo{
+        margin-left: 0;
+    }
+
+    /* ------------------- Menu Bar Button -------------------------- */
+
+    .menu-bar {
+        display: block;
+        margin: auto 5%;
+    }
+
+    .menu-bar i {
+        font-size: 1.25rem;
+        cursor: pointer;
+    }
+
+    .menu-bar i:last-child {
+        display: none;
+    }
+
+    .menu-bar.cross i:first-child {
+        display: none;
+    }
+
+    .menu-bar.cross i:last-child {
+        display: block;
+        font-size: 1.55rem;
+    }
+
+    /* ------------------- Side Nav Bar -------------------------- */
+
+    .nav-menu.active {
+        transform: translateX(0px);
+        visibility: visible;
+    }
+    
+    .nav-menu {
+        transform: translateX(-350px);
+        transition: all .3s linear;
+        visibility: hidden;
+        position: absolute;
+        top: 0;
+        left: 0;
+        background-color: #fff;
+        width: 350px;
+        /* min-height: 100vh; */
+        height: 100vh;
+        /* overflow-y:scroll; */
+        overflow-y:auto;
+        overflow-x: hidden;
+    }
+
+    .nav-menu .nav-items {
+        display: flex;
+        flex-direction: column;
+        margin: 20px 10px;
+    }
+
+    .nav-items li {
+        border-bottom: 1px solid rgb(240, 240, 240);
+        cursor: pointer;
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+
+    .nav-items li a {
+        padding: 15px 5px;
+    }
+
+    .nav-items li:last-child {
+        border: none;
+    }
+
+    .nav-items li a .fa-caret-down {
+        display: none;
+    }
+
+    .nav-items li a .fa-plus {
+        display: block;
+        font-size: 1rem;
+        float: right;
+        margin: 4px;
+    }
+
+    .nav-dropdown-link a i {
+        transition: .5s;
+    }
+
+    .nav-dropdown-link a.show i {
+        transform: rotate(225deg);
+        transition: .5s;
+    }
+
+    /* ------------------- Side Nav Bar Dropdown -------------------------- */
+
+    .nav-dropdown-link.show {
+        background-color: rgb(240, 240, 240);
+    }
+
+    .nav-dropdown-link.show>a {
+        color: #97cc44;
+    }
+
+    .dropdown.show {
+        position: relative;
+        display: block;
+        position: relative;
+        top: 0;
+        right: 0;
+        left: 0;
+        transform: none;
+        opacity: 1;
+        visibility: visible;
+        transition: .5s;
+        margin: 0;
+    }
+
+    .dropdown.show ul {
+        margin: 0;
+        margin-top: 15px;
+        width: 100%;
+    }
+
+    .dropdown.show ul li {
+        margin: 0;
+    }
+
+    .diff-dropdown {
+        left: 0;
+        padding: 0;
+        padding-bottom: 0;
+    }
+
+    .diff-dropdown.show {
+        left: 0;
+    }
+
+    .diff-dropdown .dropdown-column:first-child {
+        margin-top: 15px;
+    }
+
+    .diff-dropdown .dropdown-column {
+        margin: 0;
+        padding-left: 5px;
+        width: 100%;
+    }
+
+    .dropdown-column h5 {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        padding-top: 15px;
+        border-bottom: 0;
+    }
+
+    .dropdown-column ul {
+        margin: 0;
+    }
+
+    .dropdown-column ul li a{
+        padding: 0;
+    }
+}
+
+@media screen and (max-width:400px){
+    .nav-menu{
+        width: 85%;
+    }
+}

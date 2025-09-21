@@ -1,0 +1,165 @@
+@media screen and (max-width:1300px) {
+    .nav-buttons .btn-1 {
+        display: none;
+    }
+}
+
+@media screen and (max-width:1200px) {
+    .nav-buttons .btn-2 {
+        display: none;
+    }
+
+    #Videos {
+        display: none;
+    }
+}
+
+@media screen and (max-width:1100px) {
+    .dropdown-heading {
+        width: 100%;
+    }
+
+    .dropdown-content {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:992px) {
+    .dropdown-content {
+        display: none;
+    }
+
+    .dropdown-content:last-child {
+        display: flex;
+    }
+
+    .dropdown-column {
+        width: 49%;
+    }
+}
+
+@media screen and (max-width:950px) {
+    .nav-buttons .btn-3 {
+        display: none;
+    }
+}
+
+@media screen and (max-width:860px) {
+
+    #Videos {
+        display: flex;
+    }
+
+    .nav-items {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        background-color: #e6e8ea;
+        z-index: -1;
+    }
+
+    .nav-items ul {
+        display: block;
+        width: 95%;
+        margin: 25px auto;
+        margin-top: 50px;
+    }
+
+    .nav-items ul li {
+        padding: 15px 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-items ul li a {
+        font-size: 1.1rem;
+        font-weight: 600;
+    }
+
+    .nav-items ul li:hover {
+        background-color: lightgrey;
+    }
+
+    .nav-items ul li:hover>a {
+        color: #000000;
+    }
+
+    .nav-items .active,
+    .nav-items .active:hover {
+        background-color: lightgrey;
+    }
+
+    .nav-items .active>a,
+    .nav-items .active:hover>a {
+        color: #000000;
+    }
+
+    .nav-items .active a i {
+        transform: rotate(180deg);
+    }
+
+    .dropdown{
+        position: relative;
+        margin-top: 15px;
+        width: 100%;
+    }
+
+    .dropdown-content .dropdown-row ul{
+        margin-top: 0;
+    }
+
+    .dropdown-content .dropdown-row ul li{
+        display: block;
+        padding: 5px 10px;
+    }
+
+    .dropdown-content .dropdown-row ul li a{
+        font-size: 1rem;
+    }
+
+    .nav-menu-toggle {
+        display: block;
+    }
+
+}
+
+@media screen and (max-width:600px) {
+    .navbar {
+        padding: 0 5px;
+    }
+
+    .nav-buttons .fa-circle-half-stroke,
+    .change-mode {
+        display: none;
+    }
+
+    .dropdown-content:last-child {
+        display: block;
+    }
+
+    .dropdown-column {
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width:430px) {
+    .navbar {
+        padding: 0;
+    }
+
+    .nav-buttons .btn-4 {
+        padding: 10px 20px;
+        font-size: .9rem;
+    }
+}
+
+@media screen and (max-width:380px) {
+    .nav-buttons i {
+        display: none;
+    }
+}

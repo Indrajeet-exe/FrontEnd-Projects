@@ -1,0 +1,114 @@
+/* CSS FOR WHOLE PAGES  */
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+ 
+/* CSS FOR BODY  */
+
+body {
+    background-image: url(../images/domenico-loia-hGV2TfOh0ns-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 520px;
+    position: relative;
+}
+
+/* CSS FOR NAVBAR  */
+
+.navbar {
+    display: flex;
+    height: 50px;
+    width: 100%;
+    background-color: rgb(18, 18, 18);
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-items {
+    display: flex;
+}
+
+.nav-items li {
+    padding: 8px 0px;
+    margin: 4px;
+    font-size: 0.8rem;
+}
+
+.nav-items li a {
+    padding: 5px 10px;
+    color: white;
+}
+
+/* CSS FOR LOGO  */
+
+.logo li a {
+    color: white;
+    padding: 5px 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* CSS FOR SUB-MENUS OF NAVBAR  */
+
+.menu-bar {
+    margin: 0px 20px;
+    cursor: pointer;
+}
+
+.menu-bar .fa-bars:hover {
+    color: rgb(87, 224, 211);
+}
+
+.menu-bar .fa-bars {
+    color: white;
+    font-size: 1.2rem;
+}
+
+li.active,
+.nav-items li:hover {
+    background-color: rgb(87, 224, 211);
+    border-radius: 5px;
+}
+
+.icon {
+    margin-right: 5px;
+}
+
+/* CSS FOR MENU BUTTON FOR RESPONSIVE NAVBAR  */
+
+.open-nav-items{
+    display: none;
+    text-align: center;
+    align-items: center;
+}
+
+.open-nav-items a{
+    /* padding: 8px 0px; */
+    margin: 4px;
+    color: white;
+    font-size: 0.8rem;
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+.open-nav-items a:hover{
+    background-color: rgb(87, 224, 211);
+    border-radius: 5px;
+}
+
+.fa-caret-down{
+    margin-left: 5px;
+}
+
+.turn{
+    transform: rotate(180deg);
+}
+
+

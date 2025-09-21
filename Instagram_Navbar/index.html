@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown Profile Menu Navbar</title>
+    <script src="https://kit.fontawesome.com/0656a3ca46.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <script src="https://kit.fontawesome.com/0656a3ca46.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/5c2e67989f.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="hero">
+        <nav>
+            <div class="menu-bar" id="menuBar" onclick="toggleNav()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <img src="/images/instagram-logo-icon-white-border-text-black-background-removebg-preview.png" alt=""
+                class="logo">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <img src="/images/Indrajeet.jpg" alt="" class="user-pic" onclick="toggleMenu()">
+            <div class="sub-menu-wrap" id="subMenu">
+                <div class="sub-menu">
+                    <div class="user-info">
+                        <img src="/images/Indrajeet.jpg" alt="">
+                        <h3>Indrajeet Sharma</h3>
+                    </div>
+                    <hr>
+                    <a href="#" class="sub-menu-link">
+                        <i class="fa-solid fa-user icon"></i>
+                        <p>Edit Profile</p>
+                        <i class="fa-sharp fa-solid fa-angle-right"></i>
+                    </a>
+                    <a href="#" class="sub-menu-link">
+                        <i class="fa-solid fa-gear icon"></i>
+                        <p>Settings & Privacy</p>
+                        <i class="fa-sharp fa-solid fa-angle-right"></i>
+                    </a>
+                    <a href="#" class="sub-menu-link">
+                        <i class="fa-solid fa-circle-question icon"></i>
+                        <p>Help & Support</p>
+                        <i class="fa-sharp fa-solid fa-angle-right"></i>
+                    </a>
+                    <a href="#" class="sub-menu-link">
+                        <i class="fa-solid fa-right-from-bracket icon"></i>
+                        <p>Logout</p>
+                        <i class="fa-sharp fa-solid fa-angle-right"></i>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

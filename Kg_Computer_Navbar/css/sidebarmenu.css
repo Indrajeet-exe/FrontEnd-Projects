@@ -1,0 +1,59 @@
+
+.side-nav{
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    background-color: rgb(18, 18, 18);
+    overflow-x: hidden;
+    transition: 0.3s ease;
+    padding-top: 40px;
+}
+
+.side-nav a{
+    padding: 8px;
+    margin: 10px;
+    font-size: 0.8rem;
+    color: white;
+    display: block;
+    transition: 0.3s;
+    text-align: left;
+
+}
+
+.side-nav a:hover{
+    color: rgb(87, 224, 211);
+}
+
+.side-nav .fa-xmark{
+    position:absolute;
+    top: 14px;
+    right: 20px;
+    font-size: 1.5rem;
+}
+
+.side-nav .fa-caret-right{
+    font-size: 0.8rem;
+    margin-left: 5px;
+    float: right;
+}
+
+.sub-menu-of-side-nav{
+    display: none;
+    background-color: rgb(45, 45, 45);
+}
+
+.sub-menu-of-side-nav a{
+    color: rgb(181, 181, 181);
+    font-size: 0.75rem;
+}
+
+.rotate{
+    transform: rotate(90deg);
+}
+
+
+
+

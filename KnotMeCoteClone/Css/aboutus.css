@@ -1,0 +1,45 @@
+
+.about-us-section{
+    margin: 50px 0;
+}
+
+.about-us-section .row{
+    align-items: center;
+    justify-content: center;
+}
+
+.about-us-img{
+    display: flex;
+    justify-content: center;
+}
+
+.about-us-img img{
+    height: 371px;
+    width: 495px;
+}
+
+.about-us-content{
+    border-left: 2px solid gray;
+    padding-left: 50px
+}
+
+.about-us-content i{
+    font-size: 2rem;
+    color: #c3ebec;
+}
+
+.about-us-content h2{
+    color: #8f8f8f;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin: 40px 0;
+}
+
+.about-us-content h2 span{
+    color: #cccccc;
+    font-weight: 200;
+}
+
+.about-us-content p{
+    color: gray;
+}

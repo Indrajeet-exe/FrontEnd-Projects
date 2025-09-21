@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.about-section{
+    background-image: url('/bg-img-2.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.about-content{
+    width: 663px;
+    padding: 25px 50px;
+}
+
+.about-heading{
+    margin-bottom: 25px;
+}
+
+.about-heading h2{
+    color: white;
+    font-weight: 300;
+}
+
+.about-para{
+    border-bottom: 1px solid white;
+    padding: 10px 0;
+    position: relative;
+    height: 90px;
+    transition: height .5s;
+}
+
+.about-para p{
+    color: white;
+    font-size: 1.1rem;
+}
+
+.about-para button{
+    display: none;
+}
+
+.about-btn{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    margin-top: 25px;
+}
+
+.about-btn button{
+    display: flex;
+    align-items: center;
+    border: none;
+}
+
+.about-btn button:hover{
+    border-bottom: 1px solid white;
+}
+
+.about-btn button i{
+    font-size: .75rem;
+    margin-left: 5px;
+}
+
+.about-para:hover{
+    height: 120px;
+}
+
+.about-para:hover > button{
+    display: block;
+    transition: .6s;
+}
+
+button{
+    color: white;
+    background: transparent;
+    border: none;
+    outline: none;
+}

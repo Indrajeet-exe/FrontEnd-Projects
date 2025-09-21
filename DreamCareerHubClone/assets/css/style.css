@@ -1,0 +1,393 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+/* ---------------------------------- Header Section'css Starts Here ------------------------------------- */
+
+.header {
+    border-bottom: 1px solid lightgray;
+}
+
+.navbar-brand img {
+    width: 50px;
+    height: 50px;
+}
+
+.nav-item {
+    margin: 0 5px;
+}
+
+.nav-link {
+    font-size: .9rem;
+    color: black;
+    font-weight: 400;
+}
+
+.nav-link::after {
+    content: '';
+    height: 1px;
+    width: 0%;
+    background: black;
+    display: block;
+    margin: 2px auto;
+    transition: 0.2s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.sign-in-btn {
+    font-size: .9rem;
+    color: black;
+    font-weight: 400;
+}
+
+.sign-in-btn:hover,
+.nav-link:hover {
+    color: blue;
+}
+
+/* ---------------------------------- Hero Section'css Starts Here ------------------------------------- */
+
+.hero-section {
+    width: 100%;
+    height: 250px;
+    background: url(/assets/images/Hero_Banner.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero-section-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-section-content h3 {
+    color: #e25041;
+    font-weight: 600;
+    margin: 25px 0;
+}
+
+.hero-section-content h4 {
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.hero-section-content button {
+    color: white;
+    padding: 15px 40px;
+    font-size: 1rem;
+    background-color: #0676a8;
+    border: 1px solid #3498db;
+    box-shadow: #2474a9 0px 4px 0px, #00000066 0px 5px 5px 1px;
+    font-weight: 600;
+}
+
+/* ---------------------------------- Courses Section'css Starts Here ------------------------------------- */
+
+.courses-section-header{
+    margin: 25px 0;
+}
+
+.all-courses{
+    padding: 0 5px;
+}
+
+.all-courses h1{
+    font-weight: 300;
+}
+
+.category{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 280px;
+}
+
+.category select{
+    width: 250px;
+    height: 40px;
+    border-radius: 5px;
+    padding: 0 5px;
+    margin-left: 10px;
+}
+
+.category select:focus{
+    border: 1px solid rgba(0, 0, 255, 0.5);
+}
+
+.search-courses{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 280px;
+    margin: auto;
+}
+
+.search-courses input{    
+    width: 300px;
+    height: 40px;
+    border-radius: 5px;
+    outline: 1px solid lightgray;
+    padding-left: 15px;
+    color: lightgray;
+    border-right: none;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border: none;
+}
+
+.search-courses input:focus{
+    outline: 1px solid rgba(0, 0, 255, 0.5);
+
+}
+
+.search-courses a{    
+    width: 40px;
+    height: 42px;
+    background-color: #f2f2f2;
+    border-radius: 5px;
+    border: 1px solid lightgray;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: gray;
+}
+
+.search-courses a:hover{
+    background-color: #e4e4e4;
+    transition: .2s;
+}
+
+.course-card{
+    width: 350px;
+    height: 400px;
+    border: none;
+    outline: 1px solid #efefef;
+    border-radius: 5px;
+    padding: 0;
+    margin: 15px;
+    box-shadow: 1px 1px 10px 0px #3232321a;
+    transition: transform .2s;
+    cursor: pointer;
+}
+
+.course-card:hover{
+    transform: scale(1.02);
+    box-shadow: 1px 1px 10px 0px #32323233;
+}
+
+.card-image{
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+}
+
+.card-price{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.card-price img{
+    position: absolute;
+    background-color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 100%;
+    top: 50%;
+    left: 2.5%;
+    transform: translate(0%, -50%);
+    padding: 5px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.card-price p{
+    font-size: .9rem;
+    margin: 5px;
+    margin-left: auto;
+}
+
+.card-text h6{
+    margin: 10px;    
+}
+
+.card-text p{
+    font-size: .9rem;
+    margin: 10px;
+    margin-top: 40px;
+}
+
+
+/* ---------------------------------- testiomonials Section'css Starts Here ------------------------------------- */
+
+.testimonials-section {
+    margin: 50px 0;
+}
+
+.testimonial-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.testimonial-content img {
+    width: 125px;
+    height: 125px;
+    border-radius: 100%;
+    margin: 25px auto;
+}
+
+.testimonial-content p {
+    font-size: 14px;
+    text-align: center;
+}
+
+.testimonial-content h6 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* ---------------------------------- Footer Section'css Starts Here ------------------------------------- */
+
+.footer {
+    height: 125px;
+    width: 100%;
+    border-top: 1px solid lightgray;
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+}
+
+.footer-links P {
+    font-size: .9rem;
+    margin-right: 20px;
+}
+
+.footer-links ul {
+    display: flex;
+
+}
+
+.footer-links ul li {
+    margin: 0 7px;
+}
+
+.footer-links ul li a {
+    font-size: .9rem;
+    color: black;
+}
+
+.footer-links ul li a:hover {
+    color: blue;
+    transition: .5s;
+}
+
+/* ---------------------------------- Model Section'css Starts Here ------------------------------------- */
+
+.modal{
+    --bs-modal-width: 600px;
+}
+
+/* .modal-dialog{
+    
+} */
+
+.modal-content{
+    background-color: #f2f2f2;
+}
+
+.modal-header{
+    border: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-header img{
+    width: 400px;
+    height: 255px;
+    margin: 10px 70px;
+    border-radius: 5px;
+}
+
+.modal-header .btn-close{
+    font-size: 14px;
+} 
+
+/* .modal-body{
+
+} */
+
+.modal-body h3{
+    font-weight: 600;
+    color: black;
+    text-align: center;
+}
+
+.modal-body p{
+    font-size: .8rem;
+    text-align: center;
+    color: black;
+    font-weight: 400;
+}
+
+.modal-footer{
+    border: none;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 50px;
+}
+
+.modal-footer input{
+    width: 400px;
+    height: 50px;
+    border-radius: 5px;
+    padding: 8px;
+    outline: none;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.modal-footer input:focus{
+    border: 1px solid rgba(0, 0, 255, 0.75);
+}
+
+.modal-footer button{
+    width: 400px;
+    height: 60px;
+    border-radius: 5px;
+    font-size: 1.5rem;
+}

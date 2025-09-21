@@ -1,0 +1,71 @@
+@media screen and (min-width:1200px) {
+
+    .side-bar.toggle {
+        width: 100px;
+    }
+
+    .side-bar.toggle .side-bar-top-logo img {
+        margin-right: 0;
+    }
+
+    .side-bar.toggle .side-bar-top-logo>h4 {
+        display: none;
+    }
+
+    .side-bar.toggle .side-bar-toggler {
+        width: 30px;
+        height: 30px;
+        left: 18%;
+    }
+
+    .side-bar.toggle .side-bar-toggler a i {
+        transform: rotate(180deg);
+    }
+
+    .side-bar.toggle .side-bar-menu ul div {
+        height: 10px;
+        margin: 10px 0;
+    }
+
+    .side-bar.toggle .side-bar-menu ul div p {
+        display: none;
+    }
+
+    .side-bar.toggle .side-bar-menu ul div span {
+        display: block;
+    }
+
+    .side-bar.toggle .side-bar-menu ul div span::before {
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .side-bar.toggle .side-bar-menu ul li .sub-menu{
+        display: none;
+    }
+
+    .side-bar.toggle .side-bar-menu ul li a.active::before {
+        height: 36px;
+        left: 125%;
+    }
+
+    .side-bar.toggle .side-bar-menu ul li a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .side-bar.toggle .side-bar-menu ul li a p {
+        display: none;
+    }
+
+    .side-bar.toggle .side-bar-menu ul li a .icon {
+        display: block;
+        margin: 0;
+    }
+
+    .side-bar.toggle .side-bar-menu ul li a .fa-chevron-right {
+        display: none;
+    }
+
+}

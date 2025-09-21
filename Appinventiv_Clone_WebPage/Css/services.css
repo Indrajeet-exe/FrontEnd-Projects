@@ -1,0 +1,169 @@
+.services{
+    height: auto;
+}
+
+.services-content{
+    position: relative;
+}
+
+.services-first-box{
+    height: 400px;
+    width: 94%;
+    background-color: #fc7754;
+    padding: 15px;
+}
+
+.services-first-box h1{
+    color: white;
+    font-weight: bold;
+    padding-top: 50px;
+    width: 60%;
+    margin: 0 auto;
+}
+
+.services-first-box p{
+    color: white;
+    font-size: 1.2rem;
+    padding: 25px 0;
+    width: 60%;
+    margin: 0 auto;
+}
+
+.services-content .container-fluid{
+    padding: 0;
+    margin: 0;
+}
+
+.services-second-box{
+    height: auto;
+    position: absolute;
+    width: 87%;
+    background-color: white;
+    /* padding: 20px; */
+    border: 2px solid lightgray;
+    top: 65%;
+    right: 0;
+}
+
+.services-second-box-content{
+    padding: 20px;
+    /* display: flex; */
+}
+
+.services-second-box-content h4{  
+    font-weight: bold;
+    padding-top: 25px;
+    padding-left: 75px;
+}
+
+.services-list-div{
+    padding: 5px;
+}
+
+.services-list-div li{
+    padding: 5px;
+    margin-bottom: 5px;
+}
+
+.services-list-div a{
+    text-decoration: none;
+    color: black;
+}
+
+.services-list-div span{
+    color: #fc7754;
+    cursor: pointer;
+    font-size: 1.2rem;
+    margin-left: 35px;
+}
+
+.services-list-div a:hover {
+    color: #0092ff;
+    text-decoration: underline;
+    transition: 0.2s;
+}
+
+.services-second-box-content img{
+    width: 400px;
+    height: 282px;
+    margin-left: auto;
+}
+
+.services-list-div ul{
+    margin: 15px;
+}
+
+@media screen and (max-width:991px) {
+    .services-first-box h1{
+        font-size: 2rem;
+    }
+    
+    .services-first-box p{
+        font-size: 1rem;
+    }
+
+    .services-second-box-content img{
+        margin-right: auto;
+        margin-left: auto;
+        margin-top: 50px;
+    }
+}
+
+@media screen and (max-width:767px){
+    .services-first-box{
+        width: 95%;
+        margin: 0 auto;
+    }
+
+    .services-first-box h1{
+        font-size: 1.75rem;
+    }
+    
+    .services-first-box p{
+        font-size: 0.8rem;
+    }
+
+    .services-second-box{
+        width: 90%;
+        margin: 0 auto;
+        top: 70%;
+        right: 5%;
+    }
+
+    .services-second-box-content h4{
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .services-list-div{
+        width: 60%;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width:575px) {
+    .services-first-box h1{
+        font-size: 1.5rem;
+    }
+
+    .services-first-box p{
+        font-size: 0.75rem;
+    }
+
+    .services-second-box-content h4{
+        font-size: 1.2rem;
+    }
+
+    .services-list-div{
+        width: 90%;
+    }
+
+    .services-list-div a{
+        font-size: .8rem;
+    }    
+
+    .services-list-div span{
+        font-size: .9rem;
+    }
+}
+

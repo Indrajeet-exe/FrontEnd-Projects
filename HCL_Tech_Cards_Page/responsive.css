@@ -1,0 +1,52 @@
+@media screen and (max-width:1199px) {
+    .card{
+        height: 400px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .card{
+        height: 450px;
+    }
+}
+
+@media screen and (max-width:767px) {
+    .cards-section-content-header p {
+        font-weight: 300;
+        width: 95%;
+        font-size: 1.2rem;
+    }
+
+    .card{
+        border: none;
+        border-bottom: 2px solid white;
+        height: 340px;
+    }
+
+    .card-btn i{
+        position: static;
+        margin-left: 10px;
+    }
+
+    .card-btn p{
+        opacity: 1;
+    }
+
+    .card:hover > .card-btn i{
+        transform: none;
+    }
+}
+
+@media screen and (max-width:575px) {
+    .card{
+        height: 375px;
+    }
+}
+
+@media screen and (max-width:400px) {
+    .card{
+        height: auto;
+    }
+}
+
+

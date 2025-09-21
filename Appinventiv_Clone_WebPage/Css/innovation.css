@@ -1,0 +1,151 @@
+.innovation-div{
+    width: 60%;
+    margin: 50px auto;
+}
+
+.innovation-content{
+    margin-bottom: 50px;
+}
+
+.innovation-content h1{
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.innovation-content p{
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.innovation-div .container-fluid{
+    padding: 0;
+    margin: 0;
+}
+
+.innovation-counter{
+    padding: 0;
+    margin: 0;
+}
+
+.innovation-counter .col-md-7{
+    border-right: 1px solid lightgray;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.innovation-counter .col-md-7 span{
+    color: #0092ff;
+    font-weight: bold;
+    font-size: 8rem;
+    line-height: 1;
+    transition: 0.5s;
+}
+
+.innovation-counter .col-md-7 p{
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.innovation-counter .col-md-5 .col-md-12{
+    padding: 0 20px;
+}
+
+.innovation-counter .col-md-5 .col-md-12:first-child{
+    border-bottom: 1px solid lightgrey;
+}
+
+.innovation-counter .col-md-5 .col-md-12 span{
+    color: #0092ff;
+    font-weight: bold;
+    font-size: 5rem;
+    line-height: 1;
+    transition: 0.5s;
+}
+
+.innovation-counter .col-md-5 .col-md-12 p{
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.innovation .container-fluid{
+    margin: 50px auto;
+    padding: 20px;
+    width: 90%;
+} 
+
+.innovation-logos{
+    padding: 5px;
+}
+
+.innovation-logos .img-fluid{
+    margin: 10px;
+}
+
+/* ---------- Media Queries For Responsive Innovation Section------------ */
+
+@media screen and (max-width:1279px) {
+    .innovation-div{
+        width: 100%;
+        margin: 25px 20px;
+    }
+
+    .innovation-content{
+        width: 95%;
+    }
+
+    .innovation-div .container-fluid{
+        width: 100%;
+    }
+
+    .innovation-counter{
+        width: 767px;
+    }
+
+}
+
+@media screen and (max-width:767px){
+    .innovation-div .container-fluid{
+        width: 100%;
+    }
+
+    .innovation-counter{
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .innovation-counter .col-md-7{
+        border-right: none;
+        border-bottom: 1px solid lightgray;  
+        align-items: flex-start;
+    }
+
+    .innovation-counter .col-md-7 span{
+        font-size: 5rem;
+    }
+
+    .innovation-counter .col-md-7 p{
+        font-weight: bold;
+        font-size: 1rem;
+    }
+
+    .innovation-counter .col-md-5 .col-md-12{
+        padding: 20px;
+        padding-bottom: 0;
+    }
+
+    .innovation-counter .col-md-5 .col-md-12:first-child{
+        border-bottom: none;
+        border-right: 1px solid lightgrey;
+    }
+
+    .innovation-counter .col-md-5 .col-md-12 span{
+        font-size: 2rem;
+    }
+
+    .innovation-counter .col-md-5 .col-md-12 p{
+        font-size: 0.8rem;
+    }
+
+}

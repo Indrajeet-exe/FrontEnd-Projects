@@ -1,0 +1,55 @@
+
+.top-footer{
+    background-color: #cabcb8;
+}
+
+.top-footer .container{
+    width: 80%;
+    margin: auto;
+    padding: 15px;
+}
+
+.top-footer .container .footer-column{
+    padding: 10px;
+}
+
+.top-footer .container .footer-column h5{
+    color: white;
+    margin-bottom: 20px;
+}
+
+.top-footer .container .footer-column p{
+    color: white;
+    font-size: .95rem;
+}
+
+.footer-links{
+    margin: 0;
+    padding: 0;
+}
+
+.footer-links li{
+    margin: 2px 0;
+}
+
+.footer-links li a{
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links li a i{
+    margin-right: 5px;
+}
+
+.bottom-footer{
+    background-color: #9d9d9d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+}
+
+.bottom-footer p{
+    color: rgb(226, 226, 226);
+    font-size: .9rem;
+}

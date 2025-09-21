@@ -1,0 +1,93 @@
+@media screen and (max-width:1200px) {
+    .side-bar {
+        position: absolute;
+        left: -350px;
+        display: none;
+        z-index: 10;
+        width: 300px;
+    }
+
+    .side-bar.toggle-sidebar {
+        left: 0px;
+        display: block;
+    }
+
+    .side-bar-toggler {
+        background-color: white;
+    }
+
+    .opacity{
+        opacity: .5;
+    }
+    
+}
+
+@media screen and (max-width:992px) {
+    .layout-wrapper .buy-now {
+        bottom: 0%;
+        right: 0%;
+        transform: translate(-20%, -50%);
+    }
+}
+
+@media screen and (max-width:768px) {
+    .main-section-footer .container-fluid .row .copy-right p {
+        margin: 10px;
+    }
+
+    .main-section-footer .container-fluid .row .footer-links ul {
+        justify-content: start;
+    }
+}
+
+@media screen and (max-width:576px) {
+    .main-section-content .container-fluid .row-1 .box-1 .card {
+        height: auto;
+    }
+
+    .main-section-content .container-fluid .row-1 .box-1 .card .card-content h5 {
+        margin-bottom: 10px;
+    }
+
+    .main-section-content .container-fluid .row-1 .box-1 .card .card-content p {
+        margin-bottom: 10px;
+    }
+
+    .main-section-content .container-fluid .row-1 .box-1 .card .card-content button {
+        margin-bottom: 10px;
+    }
+
+    .main-section-footer .container-fluid .row .copy-right p {
+        font-size: .8rem;
+    }
+
+    .main-section-footer .container-fluid .row .footer-links ul li a {
+        font-size: .8rem;
+    }
+
+    .main-section-footer .container-fluid .row .footer-links ul li {
+        margin: 0 5px;
+    }
+
+    .main-section-footer .container-fluid .row .copy-right p {
+        margin: 10px 5px;
+    }
+
+    .flag-dropdown.dropdown {
+        right: -400%;
+    }
+
+    .shortcuts-dropdown.dropdown {
+        right: -500%;
+    }
+
+    .notification-dropdown.dropdown {
+        right: -400%;
+    }
+
+    .notification-dropdown {
+        display: flex;
+        flex-direction: column;
+        width: 300px;
+    }
+}

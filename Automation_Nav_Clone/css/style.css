@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {
+    background-color: whitesmoke;
+}
+
+.header {
+    box-shadow: 0 0 10px 0 lightgray;
+    position: relative;
+}
+
+/* ------------------------------------------ Style for first top Navbar ---------------------------------------------- */
+
+.top-nav {
+    height: 50px;
+    background-color: #003c71;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2%;
+}
+
+.top-nav .top-nav-links {
+    display: flex;
+}
+
+.top-nav .top-nav-links li {
+    margin: 0 5px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.top-nav .top-nav-links li a {
+    color: #fff;
+    font-size: .85rem;
+    font-weight: 400;
+}
+
+.top-nav .top-nav-links li:hover>a {
+    text-decoration: underline;
+}
+
+/* -------------------------------------------Style for Second Main Navbar ------------------------------------------ */
+
+.main-nav {
+    height: 100px;
+    padding: 0 2%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+}
+
+/* -------------- Css For Main Nav Brand -----------------  */
+
+.main-nav .main-nav-brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-nav .main-nav-brand .main-logo {
+    padding: 1rem 0;
+}
+
+.main-nav .main-nav-brand .main-logo img {
+    height: 50px;
+    width: 184px;
+    padding-right: 1rem;
+    border-right: 2px solid #65b2f5;
+    cursor: pointer;
+}
+
+.main-nav .main-nav-brand .logo-details {
+    padding: 1rem;
+}
+
+.main-nav .main-nav-brand .logo-details img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.main-nav .main-nav-brand .logo-details p {
+    line-height: 1;
+}
+
+.main-nav .main-nav-brand .logo-details p a {
+    font-size: .7rem;
+    color: #003c71;
+    font-weight: 400;
+}
+
+.main-nav .main-nav-brand .logo-details p:hover>a {
+    text-decoration: underline;
+}
+
+/* -------------- Css For Main Nav Links -----------------  */
+
+.main-nav .main-nav-links {
+    margin-left: auto;
+    margin-right: 10px;
+}
+
+.main-nav .main-nav-links ul {
+    display: flex;
+}
+
+.main-nav .main-nav-links .top-nav-links {
+    display: none;
+}
+
+.main-nav .main-nav-links ul li {
+    margin: 0 20px;
+    position: relative;
+}
+
+.main-nav .main-nav-links ul li a {
+    color: rgb(49, 49, 49);
+    font-weight: 300;
+    font-size: .9rem;
+}
+
+.main-nav .main-nav-links ul li:hover>a {
+    color: #003c71;
+}
+
+.main-nav .main-nav-links ul li a i {
+    display: none;
+}
+
+.close-nav {
+    display: none;
+}
+
+/* -------------- Css For Search btn -----------------  */
+
+.main-nav .search-btn {
+    height: 45px;
+    width: 45px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: scaleX(-1);
+    border: 1px solid lightgray;
+    transition: .5s ease;
+    cursor: pointer;
+}
+
+.main-nav .search-btn:hover {
+    background: #003c71;
+    border: none;
+}
+
+.main-nav .search-btn:hover>span {
+    color: #fff;
+    font-weight: 500;
+    font-size: 1.75rem;
+}
+
+/* -------------- Css For Search Sponsored -----------------  */
+
+.main-nav .search-sponsored {
+    padding: 1rem;
+    padding-right: 0;
+}
+
+.main-nav .search-sponsored p {
+    font-size: .6rem;
+    line-height: 1;
+}
+
+.main-nav .search-sponsored img {
+    width: 75px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.menu-bar {
+    display: none;
+}
+
+/* ------------------------------------------ Style for section and footer ---------------------------------------------- */
+
+.body-section {
+    height: 100vh;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 3% 2%;
+    background-color: #003c71;
+}
+
+.footer .domain p:first-child {
+    font-weight: 700;
+}
+
+.footer .domain p {
+    color: #fff;
+    font-size: .8rem;
+    line-height: 1.8;
+}
+
+.footer .footer-links ul li {
+    margin: 2px 0;
+}
+
+.footer .footer-links ul li a {
+    color: #fff;
+    font-size: .8rem;
+}
+
+.footer .footer-links ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer .footer-links p {
+    color: #fff;
+    margin-top: 20px;
+    font-size: .8rem;
+}
+
+.footer .footer-social-media i {
+    font-size: 1.75rem;
+    margin: 0 5px;
+    color: #fff;
+    cursor: pointer;
+}

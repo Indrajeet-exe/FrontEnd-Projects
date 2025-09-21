@@ -1,0 +1,99 @@
+@media screen and (max-width:1199px) {
+    .top-nav-links {
+        width: 90%;
+    }
+
+    .main-nav {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width:991px) {
+    #MainNavLinks {
+        display: block;
+        position: absolute;
+        position: fixed;
+        left: -100%;
+        top: 0;
+        background-color: white;
+        width: 300px;
+        height: 100vh;
+        margin: 0;
+        padding: 0;
+        border-right: 1px solid lightgray;
+        overflow-y: scroll;
+        transition: left .5s;
+        z-index: 1;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    }
+
+    #MainNavLinks li {
+        margin: 0;
+        padding: 10px;
+        border-bottom: 1px solid lightgray;
+    }
+
+    #MainNavLinks li a {
+        text-decoration: none;
+        color: gray;
+        font-size: .9rem;
+        font-weight: 400;
+        padding: 10px;
+    }
+
+    #MainNavLinks li:hover>a {
+        color: black;
+        border-bottom: none;
+    }
+
+    .top-nav-links {
+        justify-content: center;
+    }
+
+    .about-us-content {
+        border-left: none;
+    }
+
+    .kmc-family-section {
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:767px) {
+    .top-nav-links {
+        width: 100%;
+    }
+
+    .main-nav {
+        width: 100%;
+    }
+
+    .about-us-content {
+        margin-top: 50px;
+    }
+
+    .another-card{  
+        height: 300px;
+    }
+}
+
+@media screen and (max-width:575px) {
+    .main-nav-logo img {
+        width: 125px;
+        height: 50px;
+    }
+
+    .kmc-family-section .container-kmc {
+        width: 300px;
+    }
+
+    .kmc-family-section .container-kmc img {
+        height: 500px;
+    }
+
+    .cards-section{
+        padding: 25px;
+    }
+}

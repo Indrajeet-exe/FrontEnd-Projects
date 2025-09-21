@@ -1,0 +1,25 @@
+@media screen and (max-width:1199px) {}
+
+@media screen and (max-width:991px) {}
+
+@media screen and (max-width:767px) {
+    .about-content {
+        width: 100%;
+    }
+
+    .about-para {
+        position: static;
+        height: auto;
+        transition: none;
+    }
+
+    .about-para:hover {
+        height: auto;
+    }
+
+    .about-para button {
+        display: block;
+    }
+}
+
+@media screen and (max-width:575px) {}

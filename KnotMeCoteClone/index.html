@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/Images/Logo.png" type="image/x-icon">
+    <title>knotmecute.com</title>
+    <!--------------------------------------- CSS only ------------------------------------------------------->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+    <script src="https://kit.fontawesome.com/0656a3ca46.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/5c2e67989f.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="/Css/style.css">
+    <link rel="stylesheet" href="/Css/header.css">
+    <link rel="stylesheet" href="/Css/hero.css">
+    <link rel="stylesheet" href="/Css/cards.css">
+    <link rel="stylesheet" href="/Css/getintouch.css">
+    <link rel="stylesheet" href="/Css/anothercards.css">
+    <link rel="stylesheet" href="/Css/aboutus.css">
+    <link rel="stylesheet" href="/Css/firsttimeever.css">
+    <link rel="stylesheet" href="/Css/slider.css">
+    <link rel="stylesheet" href="/Css/shopnow.css">
+    <link rel="stylesheet" href="/Css/kmcfamily.css">
+    <link rel="stylesheet" href="/Css/footer.css">
+    <link rel="stylesheet" href="/Css/responsive.css">
+</head>
+
+<body>
+
+    <!------------------------------------ Header Section Starts Here ---------------------------------------->
+
+    <header class="header-section">
+        <nav class="top-nav">
+            <ul class="top-nav-links">
+                <li><a href="#">CONTACT US +91-8826139515 | +91-9810414778</a></li>
+                <li class="d-lg-block d-none">
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <nav class="main-nav">
+            <div class="menu-bar d-lg-none" onclick="showNav()">
+                <a href="#"><i class="fa-solid fa-bars"></i></a>
+            </div>
+            <div class="main-nav-brand">
+                <div class="main-nav-logo">
+                    <img class="img-fluid" src="/Images/Logo.png" alt="Logo">
+                </div>
+                <ul class="main-nav-links" id="MainNavLinks">
+                    <li onclick="hideNav()"><a class="close-nav d-lg-none d-block" href="#">Close<i class="fa-solid fa-xmark"></i></a></li>
+                    <li><a href="#">HOME</a></li>
+                    <li class="d-lg-block d-none"><a href="#">ALL PRODUCTS<i class="fa-solid fa-angle-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Earrings</a></li>
+                            <li><a href="#">Neckpieces/choker</a></li>
+                            <li><a href="#">Bangles/hathphool</a></li>
+                            <li><a href="#">Keychains</a></li>
+                            <li><a href="#">Rings</a></li>
+                            <li><a href="#">Brooches</a></li>
+                            <li><a href="#">Head Accessories</a></li>
+                            <li><a href="#">Hairbows</a></li>
+                            <li><a href="#">Mangtikka</a></li>
+                            <li><a href="#">Mathapatti</a></li>
+                        </ul>
+                    </li>
+                    <li class="d-lg-block d-none"><a href="#">COLLECTIONS<i class="fa-solid fa-angle-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Best Seller</a></li>
+                            <li><a href="#">Valentine Collection</a></li>
+                            <li><a href="#">Banjaran Collection</a></li>
+                            <li><a href="#">Hoops Collection</a></li>
+                            <li><a href="#">Quirk Collection</a></li>
+                            <li><a href="#">Festive Collection</a></li>
+                            <li><a href="#">Mehndi Collection</a></li>
+                            <li><a href="#">Handcrafted Rakhis</a></li>
+                        </ul>
+                    </li>
+
+                    <div class="d-lg-none d-block">
+                        <li><a href="#">COLLECTIONS</a></li>
+                        <li><a href="#">Best Seller</a></li>
+                        <li><a href="#">Valentine Collection</a></li>
+                        <li><a href="#">Banjaran Collection</a></li>
+                        <li><a href="#">Hoops Collection</a></li>
+                        <li><a href="#">Quirk Collection</a></li>
+                        <li><a href="#">Festive Collection</a></li>
+                        <li><a href="#">Mehndi Collection</a></li>
+                        <li><a href="#">Handcrafted Rakhis</a></li>
+                    </div>
+
+                    <div class="d-lg-none d-block">
+                        <li><a href="#">ALL PRODUCTS</a></li>
+                        <li><a href="#">Earrings</a></li>
+                        <li><a href="#">Neckpieces/choker</a></li>
+                        <li><a href="#">Bangles/hathphool</a></li>
+                        <li><a href="#">Keychains</a></li>
+                        <li><a href="#">Rings</a></li>
+                        <li><a href="#">Brooches</a></li>
+                        <li><a href="#">Head Accessories</a></li>
+                        <li><a href="#">Hairbows</a></li>
+                        <li><a href="#">Mangtikka</a></li>
+                        <li><a href="#">Mathapatti</a></li>
+                    </div>
+                </ul>
+            </div>
+            <div class="main-nav-brand">
+                <div class="main-nav-search-btn">
+                    <a href="#"><i class="fa-sharp fa-solid fa-magnifying-glass"></i></a>
+                </div>
+                <ul class="main-nav-links">
+                    <li><a href="#"><span class="d-none d-lg-block">LOGIN</span><i
+                                class="fa-solid fa-user d-lg-none d-block"></i></a></li>
+                    <li><a href="#"><span class="d-none d-lg-inline-block">CART/&#8377;0.00</span><i
+                                class="fa-solid fa-cart-shopping"></i></a>
+                        <!-- <div class="dropdown-menu cart">
+                            <p>No products in the cart.</p>
+                        </div> -->
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!------------------------------------ Hero Section Starts Here ------------------------------------------>
+
+    <section class="hero-section">
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="/Images/Main-Slider/1.jpg" class="d-block w-100" alt="#">
+                    <div class="carousel-caption d-none d-lg-block">
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="/Images/Main-Slider/2.jpg" class="d-block w-100" alt="#">
+                    <div class="carousel-caption d-none d-lg-block">
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="/Images/Main-Slider/3.jpg" class="d-block w-100" alt="#">
+                    <div class="carousel-caption d-none d-lg-block">
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="/Images/Main-Slider/4.jpg" class="d-block w-100" alt="#">
+                    <div class="carousel-caption d-none d-lg-block">
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!------------------------------- FEATURED PRODUCTS Cards Section Starts Here ---------------------------->
+
+
+    <section class="cards-section">
+        <h3 class="section-heading">FEATURED PRODUCTS</h3>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 col-12 card">
+                    <img src="/Images/Cards/1.jpg" alt="Cards">
+                    <div class="card-content">
+                        <h3>NECKPIECES</h3>
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card">
+                    <img src="/Images/Cards/2.jpg" alt="Cards">
+                    <div class="card-content">
+                        <h3>BANGLES</h3>
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card">
+                    <img src="/Images/Cards/3.jpg" alt="Cards">
+                    <div class="card-content">
+                        <h3>EARRINGS</h3>
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card">
+                    <img src="/Images/Cards/4.jpg" alt="Cards">
+                    <div class="card-content">
+                        <h3>HANDCUFFS</h3>
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card">
+                    <img src="/Images/Cards/5.jpg" alt="Cards">
+                    <div class="card-content">
+                        <h3>RINGS</h3>
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 card">
+                    <img src="/Images/Cards/6.jpg" alt="Cards">
+                    <div class="card-content">
+                        <h3>HEADBANDS</h3>
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------------------------------- Get In Touch Section Starts Here --------------------------------------->
+
+    <section class="get-in-touch-section">
+        <div class="container">
+            <img class="d-md-block d-none" src="/Images/Get-In-Touch.jpeg" alt="#">
+            <img class="d-block d-md-none" src="/Images/Get-In-Touch-2.jpeg" alt="#">
+            <p>GET IN TOUCH WITH OUR KNOTMECUTE TEAM THROUGH WHATSAPP FOR CUSTOMISATIONS</p>
+            <button class="btn">GET IN TOUCH</button>
+        </div>
+    </section>
+
+    <!-------------------------- Our Exquisite Collection Cards Section Starts Here ------------------------->
+
+    <section class="cards-section">
+        <h3 class="section-heading">Our Exquisite Collection</h3>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-12 card another-card">
+                    <img src="/Images/Another-Cards/1.jpeg" alt="Cards">
+                    <div class="another-card-content">
+                        <h3>BANJARAN <BR></BR> COLLECTIONS</h3>
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 card another-card">
+                    <img src="/Images/Another-Cards/2.jpeg" alt="Cards">
+                    <div class="another-card-content">
+                        <h3>HOOPS <BR></BR> COLLECTION</h3>
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 card another-card">
+                    <img src="/Images/Another-Cards/3.jpeg" alt="Cards">
+                    <div class="another-card-content">
+                        <h3>MEHNDI <BR></BR> COLLECTION</h3>
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 card another-card">
+                    <img src="/Images/Another-Cards/4.jpeg" alt="Cards">
+                    <div class="another-card-content">
+                        <h3>FESTIVE <BR></BR> COLLECTION</h3>
+                        <button class="btn">SHOP NOW</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!----------------------------------- About Us Section Starts Here --------------------------------------->
+
+    <section class="about-us-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7 col-12 about-us-img">
+                    <img class="img-fluid" src="/Images/AboutUs.jpg" alt="#">
+                </div>
+                <div class="col-md-5 col-12 about-us-content">
+                    <i class="fa-solid fa-quote-right"></i>
+                    <h2><span>HANDCRAFTED WITH</span>PASSION & EXCELLENCE</h2>
+                    <p>Knot Me Cute is a group of
+                        maestros known for their brilliant
+                        craftsmanship. Every stitch from
+                        our needle has the skill and a touch
+                        of passion embedded with the
+                        thread of excellence. Our designs
+                        have inherited creativity and class
+                        that elevates your style statement
+                        with truly special elements
+                        embraced. </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------------------------------ First Time Ever Section Starts Here ------------------------------------->
+
+    <section class="first-time-ever-section">
+        <div class="container">
+            <img class="img-fluid" src="/Images/first time ever.jpg" alt="#">
+        </div>
+    </section>
+
+    <!------------------------------ INFLUENCERS/CELEBS Section Starts Here --------------------------------->
+
+    <section class="slider-section">
+        <h3 class="section-heading">INFLUENCERS / CELEBS</h3>
+        <div class="slide-container swiper">
+            <div class="slide-content">
+                <div class="card-wrapper swiper-wrapper">
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/1.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/2.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/3.png" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/4.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/5.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/6.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/7.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/8.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/9.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/10.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/11.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/12.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/13.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/14.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/15.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/16.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/17.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/18.png" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/19.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/20.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/21.jpg" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/22.png" alt="#">
+                    </div>
+                    <div class="card swiper-slide">
+                        <img src="/Images/Slider/23.jpg" alt="#">
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-button-next swiper-navBtn"></div>
+            <div class="swiper-button-prev swiper-navBtn"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <!----------------------------------- Shop Now Section Starts Here --------------------------------------->
+
+    <section class="shop-now-section">
+        <div class="container">
+            <img class="d-md-block d-none" src="/Images/Shop-Now.jpg" alt="#">
+            <img class="d-block d-md-none" src="/Images/Shop-Now-2.jpeg" alt="#">
+            <button class="btn">SHOP NOW</button>
+        </div>
+    </section>
+
+    <!---------------------------------- KMC Family Section Starts Here -------------------------------------->
+
+    <section class="kmc-family-section">
+        <div class="container-kmc">
+            <img src="/Images/KMC Family.jpg" alt="#">
+            <button class="btn">KMC Family</button>
+        </div>
+        <div class="follow d-lg-flex d-none">
+            <a href="#">knotmecute</a>
+            <button class="btn">Follow</button>
+            <!-- <div class="container grid">
+                <div class="row">
+                    <div class="col-4 grid-card">
+                        <img src="/Images/KMC-Family/1.jpg" alt="#">
+                    </div>
+                    <div class="col-4 grid-card">
+                        <img src="/Images/KMC-Family/2.jpg" alt="#">
+                    </div>
+                    <div class="col-4 grid-card">
+                        <img src="/Images/KMC-Family/3.jpg" alt="#">
+                    </div>
+                    <div class="col-4 grid-card">
+                        <img src="/Images/KMC-Family/4.jpg" alt="#">
+                    </div>
+                    <div class="col-4 grid-card">
+                        <img src="/Images/KMC-Family/5.jpg" alt="#">
+                    </div>
+                    <div class="col-4 grid-card">
+                        <img src="/Images/KMC-Family/6.jpg" alt="#">
+                    </div>
+                    <div class="col-4 grid-card">
+                        <img src="/Images/KMC-Family/7.jpg" alt="#">
+                    </div>
+                    <div class="col-4 grid-card">
+                        <img src="/Images/KMC-Family/8.jpg" alt="#">
+                    </div>
+                    <div class="col-4 grid-card">
+                        <img src="/Images/KMC-Family/9.jpg" alt="#">
+                    </div>
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+    <!-------------------------------------- Footer Section Starts Here -------------------------------------->
+
+    <footer class="footer-section">
+        <div class="top-footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 col-12 footer-column">
+                        <h5>ABOUT US</h5>
+                        <p>Handcrafted by some of the ﬁne
+                            Artisans, Knot me cute brings to
+                            you a line of handcrafted textile
+                            jewellery that gives you a full
+                            statement look . it is Designed
+                            with Modern and Indian design
+                            sensibilities keeping in mind .</p>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12 footer-column">
+                        <h5>ABOUT US</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Our journey</a></li>
+                            <li><a href="#">Fashion</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12 footer-column">
+                        <h5>SUPPORT</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">Gift Cards</a></li>
+                            <li><a href="#">Feedback</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Return Policy</a></li>
+                            <li><a href="#">Work With Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12 footer-column">
+                        <h5>CONTACT US</h5>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fa-brands fa-facebook"></i>Like us on Facebook</a></li>
+                            <li><a href="#"><i class="fa-brands fa-instagram"></i>Follow us on Instagram</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bottom-footer">
+            <p>Copyright 2023 &#169; Knot Me Cute</p>
+        </div>
+    </footer>
+
+    <!------------------------------------ JavaScript Bundle with Popper ------------------------------------->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN"
+        crossorigin="anonymous"></script>
+
+</body>
+
+<script src="/swiper/swiper-bundle.min.js"></script>
+<script src="/script.js"></script>
+
+</html>

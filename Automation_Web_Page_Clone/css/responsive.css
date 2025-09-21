@@ -1,0 +1,220 @@
+@media screen and (max-width:1230px) {
+    .top-nav .top-nav-links:first-child {
+        display: none;
+    }
+
+    .top-nav {
+        justify-content: end;
+    }
+
+    .main-nav .search-btn {
+        margin-left: auto;
+    }
+
+    .menu-bar {
+        display: block;
+        margin: 1rem;
+        cursor: pointer;
+    }
+
+    .menu-bar i {
+        font-size: 1.25rem;
+        color: #003c71;
+    }
+
+    .main-nav .main-nav-links {
+        position: absolute;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        margin: 0;
+        background-color: white;
+        height: 100vh;
+        overflow-y: scroll;
+        z-index: 1;
+        width: 300px;
+        transition: right .5s;
+    }
+
+    .main-nav .main-nav-links ul {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main-nav .main-nav-links ul li {
+        margin: 0;
+        position: relative;
+        border-bottom: 1px solid lightgray;
+    }
+
+    .main-nav .main-nav-links ul li a {
+        font-weight: 400;
+        font-size: .95rem;
+        margin: 15px;
+        display: block;
+    }
+
+    .main-nav .main-nav-links ul li a i {
+        display: block;
+        position: absolute;
+        top: 0;
+        right: 0;
+        color: rgb(201, 201, 201);
+        background-color: rgb(245, 245, 245);
+        padding: 20px;
+        font-size: .8rem;
+        border-left: 1px dashed lightgray;
+    }
+
+    .close-nav {
+        display: block;
+        background-color: #003c71;
+        padding: 20px;
+        cursor: pointer;
+    }
+
+    .close-nav a {
+        display: flex;
+        align-items: center;
+        color: white;
+        font-weight: 400;
+        float: right;
+    }
+
+    .close-nav a i {
+        margin-left: 10px;
+        font-size: 1rem;
+    }
+
+    .main-nav .main-nav-links .top-nav-links {
+        display: block;
+        margin-bottom: 50px;
+    }
+
+    .main-nav .main-nav-links .top-nav-links li {
+        border-bottom: none;
+    }
+
+    .main-nav .main-nav-links .top-nav-links li a:hover {
+        text-decoration: underline;
+    }
+
+    .dropdown {
+        /* display: none; */
+        position: relative;
+        top: 0;
+        left: 100%;
+        right: 0;
+        background-color: #5980a3;
+        width: 0;
+        max-height: 0;
+        transition: left .5s;
+        overflow: hidden;
+    }
+
+    .main-nav .main-nav-links ul li:last-child>.dropdown {
+        left: 100%;
+    }
+
+    .dropdown ul li a {
+        margin: 0 !important;
+    }
+
+    .main-nav .main-nav-links ul li.active>.dropdown {
+        left: 0;
+        width: 100%;
+        max-height: 400px;
+    }
+
+    .main-nav .main-nav-links ul li.active>a i {
+        background-color: #5980a3;
+        color: white !important;
+        border-left: none;
+    }
+}
+
+
+@media screen and (max-width:850px) {
+    .footer div {
+        margin: 10px;
+        margin-bottom: 25px;
+    }
+}
+
+@media screen and (max-width:625px) {
+    .main-nav .main-nav-brand {
+        flex-direction: column;
+    }
+
+    .main-nav .main-nav-brand .main-logo {
+        padding: 0;
+    }
+
+    .main-nav .main-nav-brand .main-logo img {
+        height: 37.5px;
+        width: 138px;
+        padding-right: 0;
+        padding-bottom: .1rem;
+        border-right: none;
+        cursor: pointer;
+    }
+
+    .main-nav .main-nav-brand .logo-details {
+        padding: .1rem;
+        display: flex;
+        align-items: center;
+        border-top: 2px solid #65b2f5;
+    }
+
+    .main-nav .main-nav-brand .logo-details img {
+        width: 23px;
+        height: 23px;
+        margin-right: 10px;
+    }
+
+    .main-nav .main-nav-brand .logo-details p {
+        line-height: 1;
+    }
+
+    .main-nav .main-nav-brand .logo-details p a {
+        font-size: .65rem;
+    }
+
+    .main-nav .search-btn {
+        height: 33px;
+        width: 33px;
+    }
+
+
+    .main-nav .search-sponsored p {
+        font-size: .5rem;
+    }
+
+
+    .main-nav .search-sponsored img {
+        width: 50px;
+        height: 20px;
+        cursor: pointer;
+    }
+
+}
+
+@media screen and (max-width:390px) {
+
+    .main-nav .main-nav-brand .logo-details {
+        border-top: 1px solid #65b2f5;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        background-color: white;
+        justify-content: center;
+        padding: .5rem;
+    }
+    
+    .main-nav .main-nav-brand .main-logo img {
+        height: 35px;
+        width: 125px;
+    }
+
+}

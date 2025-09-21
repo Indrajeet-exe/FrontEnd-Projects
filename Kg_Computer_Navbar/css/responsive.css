@@ -1,0 +1,32 @@
+/* MEDIA QUERIES FOR RESPONSIVE NAVBAR  */
+
+@media screen and (max-width: 1025px) {
+    
+    .open-nav-items{
+        display: block;
+    }
+
+    .nav-items {
+        position: fixed;
+        width: 100%;
+        height: auto;
+        background-color: rgb(38, 38, 38);
+        top: 50px;
+        left: -100%;
+        text-align: center;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        /* transition: all .5s; */
+    }
+
+    .nav-items li {
+        font-size: 0.8rem;
+    }
+
+    li.active,
+    .nav-items li a:hover {
+        color: rgb(87, 224, 211);
+        background: none;
+    }
+}

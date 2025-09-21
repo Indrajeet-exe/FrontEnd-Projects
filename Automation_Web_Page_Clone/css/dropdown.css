@@ -1,0 +1,49 @@
+@media screen and (min-width:1230px) {
+    .main-nav .main-nav-links ul li:hover .dropdown {
+        max-height: 500px;
+        border-bottom: 3px solid #003c71;
+    }
+}
+
+.dropdown {
+    position: absolute;
+    top: 145%;
+    left: -25%;
+    background-color: #5980a3;
+    width: 207px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s;
+}
+
+
+.main-nav .main-nav-links ul li:last-child>.dropdown {
+    left: -150%;
+}
+
+.dropdown ul {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.dropdown ul li {
+    margin: 0 !important;
+    padding: 10px 20px;
+    border-bottom: 1px lightgray dotted;
+    cursor: pointer;
+}
+
+.dropdown ul li:last-child {
+    border-bottom: none;
+}
+
+.dropdown ul li a {
+    color: #fff !important;
+    font-size: .9rem !important;
+}
+
+.dropdown ul li:hover {
+    background-color: #4c7396;
+    transition: .5s ease;
+}

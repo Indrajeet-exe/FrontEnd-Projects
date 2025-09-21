@@ -1,0 +1,173 @@
+.development{
+    position: relative;
+    padding: 10px;
+}
+
+.development-content{
+    width: 65%;
+    margin-top: 250px;
+    margin-bottom: 25px;
+}
+
+.development-content h1{
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 20px 0;
+} 
+
+.development-content p{
+    letter-spacing: 1px;
+    font-size: 1.2rem;
+    width: 90%;
+}
+
+.development .container{
+    padding: 0;
+    margin: 0;
+}
+
+/* .development-content-cards{
+
+} */
+
+.cards{
+    margin: 50px 85px;
+}
+
+.card-div{
+    position: relative;
+    border: 1px solid lightgrey;
+    padding: 20px 50px;
+}
+
+.card-img-div{
+    width: 100px;
+    height: 100px;
+}
+
+.card-img{
+    margin: 10px 0;
+}
+
+.card-img-2{
+    position: absolute;    
+    top: 2%;
+    right: 2%;
+}
+
+.card-div h5{
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.card-div p{
+    font-weight: 500;
+}
+
+
+/* .development-scroll-cards{
+    margin-bottom: 50px;
+}
+
+.development-scroll-cards .cards-div{
+    width: 60%;
+    display: flex;
+    overflow-x: auto;
+    margin: 0 auto;
+}
+
+.development-scroll-cards .cards-div::-webkit-scrollbar{
+    visibility: hidden;
+}
+
+.development-scroll-cards .cards-div .d-card{
+    height: 100%;
+    width: 100%;
+    padding: 50px;
+}
+
+.development-scroll-cards .cards-div .d-card img{
+    height: 50px;
+    width: 50px;
+    margin: 20px 0;
+}
+
+.card-toggle-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-toggle-buttons .btn{
+    color: white;
+    border-radius: 100px;
+    margin: 1px;
+    background-color: #0092ff;
+}
+
+.card-toggle-buttons .btn:hover{
+    color: white;
+    background-color: #0084ea;
+} */
+
+
+
+@media screen and (max-width:991px) {
+    .development-content{
+        width: 90%;
+    }
+
+    .card-div{
+        margin: 15px 0;
+    }
+
+    .development-content h1{
+        font-size: 2rem;
+    }
+
+    .development-content p{
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width:767px){
+    .development-content{
+        width: 80%;
+        margin: 50px 25px;
+    }
+
+    .development-content h1{
+        font-size: 1.5rem;
+    }
+
+    .development-content p{
+        font-size: 0.75rem;
+    }
+
+    .card-img-2{
+        width: 35px;
+        height: 35px;
+    }
+
+    .card-div h5{
+        font-size: 1rem;
+    }
+    
+    .card-div p{
+        font-size: 0.75rem;
+    }
+}
+
+@media screen and (max-width:575px){    
+    .development-content h1{
+        font-size: 1.25rem;
+    }
+
+    .development-content p{
+        font-size: 0.75rem;
+    }
+    
+    .cards{
+        margin: 20px 25px;
+    }
+}

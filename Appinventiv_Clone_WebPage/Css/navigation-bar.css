@@ -1,0 +1,101 @@
+.navigation-bar{
+    width: 100%;
+}
+
+.navbar{
+    height: 92px;
+}
+
+.navbar .container-fluid {
+    margin: 10px 50px;    
+}
+
+.navbar-brand {
+    font-size: 1.7rem;
+    color: white;
+    font-weight: bold;
+    padding: 0px;
+    margin: 0px;
+}
+
+.navbar-brand:hover {
+    color: white;
+}
+
+.navbar-nav {
+    padding: 0 10px;
+}
+
+.nav-item {
+    padding: 5px 15px;
+}
+
+.nav-link {
+    color: white;
+    font-size: 0.9rem;
+    padding: 5px;
+}
+
+.nav-link:hover {
+    color: #0092ff;
+}
+
+.nav-link::after {
+    content: '';
+    width: 0%;
+    height: 3px;
+    background: #0092ff;
+    display: block;
+    margin: 2px auto;
+    transition: 0.2s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.navbar-nav .btn {
+    padding: 10px 25px;
+}
+
+.navbar-nav .btn:hover {
+    background-color: #0084ea;
+    color: white;
+}
+
+nav.scroll-nav {
+    background-color: white;
+    transition: 0.5s;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+}
+
+nav.scroll-nav .navbar-brand,
+nav.scroll-nav .nav-link {
+    color: black;
+}
+
+nav.scroll-nav .nav-link:hover {
+    color: #0092ff;
+}
+
+
+/* ---------- Media Queries For Responsive Navbar ------------ */
+
+@media screen and (max-width: 991px) {
+    .navbar{
+        background-color: white;
+        height: auto;
+    }
+
+    .navbar .container-fluid{
+        padding: 10px;
+    }
+
+    .navbar-brand, .nav-link{
+        color: black;
+    }
+
+    .navbar-brand:hover{
+        color: black;
+    }
+}

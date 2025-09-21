@@ -1,0 +1,165 @@
+.header{
+    position: relative;
+}
+
+/* -------------------------------------- Top Nav Css ---------------------- */
+
+.top-nav {
+    background-color: #cabcb8;
+}
+
+.top-nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;
+}
+
+.top-nav-links li {
+    margin: 5px 0;
+}
+
+.top-nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: .8rem;
+}
+
+.top-nav-links li a i {
+    margin: 0 5px;
+}
+
+/* -------------------------------------- Main Nav Css ---------------------- */
+
+.main-nav {
+    display: flex;
+    width: 80%;
+    margin: 40px auto;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 40px;
+    border-bottom: 1px solid lightgray;
+}
+
+.main-nav-brand {
+    display: flex;
+    align-items: center;
+}
+
+.main-nav-brand:last-child {
+    border-left: 1px solid lightgray;
+    padding-left: 20px;
+}
+
+.main-nav-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-nav-logo img {
+    width: 200px;
+    height: 75px;
+}
+
+.main-nav-links {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0 10px;
+}
+
+.main-nav-links li {
+    margin: 0 10px;
+}
+
+.main-nav-links li a {
+    text-decoration: none;
+    color: gray;
+    font-size: .9rem;
+    font-weight: 400;
+}
+
+.main-nav-links li:hover>a {
+    color: black;
+    border-bottom: 3px solid #cabcb8;
+}
+
+.main-nav-search-btn {
+    border: 1px solid gray;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.main-nav-search-btn a {
+    display: inline-block;
+    font-size: .9rem;
+    color: lightgray;
+}
+
+.main-nav-links li:hover>.dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu {
+    height: auto;
+    width: 250px;
+    border-radius: 0;
+    padding: 15px;
+    border: 2px solid lightgray;
+    margin-top: 1px;
+}
+
+.dropdown-menu li {
+    padding: 10px 0;
+    border-bottom: 1px solid lightgray;
+}
+
+.dropdown-menu li a {
+    color: gray;
+    font-size: 1rem;
+}
+
+.dropdown-menu li:last-child {
+    border-bottom: none;
+}
+
+.dropdown-menu li:hover>a {
+    color: black;
+    border-bottom: none;
+}
+
+/* .cart {
+    width: 225px;
+    height: 55px;
+}
+
+.cart p {
+    color: gray;
+} */
+
+.menu-bar{
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.menu-bar a{
+    color: gray;
+    font-size: 1.1rem;
+}
+
+.close-nav{
+    color: black;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.close-nav i{
+    margin: 5px;
+}

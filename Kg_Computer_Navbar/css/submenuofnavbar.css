@@ -1,0 +1,28 @@
+
+.sub-menu {
+    display: none;
+    border-radius: 5px;
+    box-shadow: 0px 8px 16px 0px rgb(0, 0, 0, 0.5);
+}
+
+.nav-items li:hover .sub-menu {
+    display: block;
+    position: absolute;
+    background: rgb(18, 18, 18);
+    margin-top: 10px;
+}
+
+.nav-items li:hover .sub-menu ul {
+    display: block;
+}
+
+.nav-items li:hover .sub-menu ul li {
+    width: auto;
+    text-align: left;
+    background: transparent;
+}
+
+.nav-items li:hover .sub-menu ul li a:hover {
+    color: rgb(87, 224, 211);
+}
+
